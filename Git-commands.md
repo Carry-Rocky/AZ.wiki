@@ -41,4 +41,5 @@ If you want to check your configuration settings, you can use the git config --l
 You can also check what Git thinks a specific key’s value is by typing git config <key>:
 
 `$ git config user.name`
+
 `John Doe`
