@@ -1,0 +1,1 @@
+Specifics of npm's package.json handling https://docs.npmjs.com/cli/v8/configuring-npm/package-json
