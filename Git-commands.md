@@ -43,3 +43,6 @@ That command does the same thing as the previous one, but the target directory i
 
 **Git Basics - Recording Changes to the Repository**  
 https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository
+
+**Git Basics - Undoing Things**  
+https://git-scm.com/book/en/v2/Git-Basics-Undoing-Things
