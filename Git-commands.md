@@ -40,3 +40,19 @@ That creates a directory named libgit2, initializes a .git directory inside it, 
 If you want to clone the repository into a directory named something other than libgit2, you can specify the new directory name as an additional argument:  
 `$ git clone https://github.com/libgit2/libgit2 mylibgit`  
 That command does the same thing as the previous one, but the target directory is called mylibgit.
+
+**Staging Modified Files**  
+Let’s change a file that was already tracked. If you change a previously tracked file called CONTRIBUTING.md and then run your git status command again, you get something that looks like this:  
+`$ git status`  
+`On branch master`  
+`Your branch is up-to-date with 'origin/master'.`  
+`Changes to be committed:`  
+  `(use "git reset HEAD <file>..." to unstage)`  
+  
+    `new file:   README`  
+  
+`Changes not staged for commit:`  
+  `(use "git add <file>..." to update what will be committed)`  
+  `(use "git checkout -- <file>..." to discard changes in working directory)`  
+  
+    `modified:   CONTRIBUTING.md`
