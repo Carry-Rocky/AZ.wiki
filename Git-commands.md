@@ -41,8 +41,11 @@ If you want to clone the repository into a directory named something other than 
 `$ git clone https://github.com/libgit2/libgit2 mylibgit`  
 That command does the same thing as the previous one, but the target directory is called mylibgit.
 
-**Git Basics - Recording Changes to the Repository**  
+**Recording Changes to the Repository**  
 https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository
 
-**Git Basics - Undoing Things**  
+**Undoing Things**  
 https://git-scm.com/book/en/v2/Git-Basics-Undoing-Things
+
+**Basic Branching and Merging**  
+https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging
