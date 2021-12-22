@@ -41,22 +41,5 @@ If you want to clone the repository into a directory named something other than 
 `$ git clone https://github.com/libgit2/libgit2 mylibgit`  
 That command does the same thing as the previous one, but the target directory is called mylibgit.
 
-**Staging Modified Files**  
-Let’s change a file that was already tracked. If you change a previously tracked file called CONTRIBUTING.md and then run your git status command again, you get something that looks like this:  
->$ git status  
->On branch master  
->Your branch is up-to-date with 'origin/master'.  
->Changes to be committed:  
->  (use "git reset HEAD <file>..." to unstage)  
->  
->    new file:   README  
->  
->Changes not staged for commit:  
->  (use "git add <file>..." to update what will be committed)  
->  (use "git checkout -- <file>..." to discard changes in working directory)  
->  
->    modified:   CONTRIBUTING.md  
-
-The CONTRIBUTING.md file appears under a section named “Changes not staged for commit” — which means that a file that is tracked has been modified in the working directory but not yet staged. To stage it, you run the git add command.  
-It turns out that Git stages a file exactly as it is when you run the git add command.  
-If you modify a file after you run git add, you have to run git add again to stage the latest version of the file.
+**Git Basics - Recording Changes to the Repository**  
+https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository
