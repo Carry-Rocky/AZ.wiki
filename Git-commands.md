@@ -56,4 +56,5 @@ Let’s change a file that was already tracked. If you change a previously track
 >  (use "git checkout -- <file>..." to discard changes in working directory)  
 >  
 >    modified:   CONTRIBUTING.md  
+
 The CONTRIBUTING.md file appears under a section named “Changes not staged for commit” — which means that a file that is tracked has been modified in the working directory but not yet staged. To stage it, you run the git add command. git add is a multipurpose command — you use it to begin tracking new files, staging files, and doing other things like marking merge-conflicted files as resolved. It may be helpful to think of it more as “add precisely this content to the next commit” rather than “add this file to the project”.
