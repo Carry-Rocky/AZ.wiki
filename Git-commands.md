@@ -46,7 +46,7 @@ You can also check what Git thinks a specific key’s value is by typing git con
 
 **Initializing a Repository in an Existing Directory**
 
-If you have a project directory that is currently not under version control and you want to start controlling it with Git, you first need to go to that project’s directory. If you’ve never done this, it looks a little different depending on which system you’re running:
+If you have a project directory that is currently not under version control and you want to start controlling it with Git, you first need to go to that project’s directory:
 
 `$ cd /Users/user/my_project`
 
