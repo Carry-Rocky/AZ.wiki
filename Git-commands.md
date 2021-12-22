@@ -49,3 +49,18 @@ https://git-scm.com/book/en/v2/Git-Basics-Undoing-Things
 
 **Basic Branching and Merging**  
 https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging
+
+**Remote Branches**  
+https://git-scm.com/book/en/v2/Git-Branching-Remote-Branches
+
+**Rebasing**  
+https://git-scm.com/book/en/v2/Git-Branching-Rebasing
+
+**Stashing and Cleaning**  
+https://git-scm.com/book/en/v2/Git-Tools-Stashing-and-Cleaning
+
+**Reset Demystified**  
+https://git-scm.com/book/en/v2/Git-Tools-Reset-Demystified
+
+**Advanced Merging**  
+https://git-scm.com/book/en/v2/Git-Tools-Advanced-Merging
