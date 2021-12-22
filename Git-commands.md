@@ -1,6 +1,5 @@
 https://git-scm.com/ is a great place to learn Git. And Pro Git https://git-scm.com/book/en/v2 is a good reference book.  
-Here are some notes about the usage of Git commands:
-
+Here are some notes about the usage of Git commands:  
 **# Download for macOS:**
 
 `$ brew install git`
