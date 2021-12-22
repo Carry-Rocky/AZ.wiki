@@ -57,4 +57,6 @@ Let’s change a file that was already tracked. If you change a previously track
 >  
 >    modified:   CONTRIBUTING.md  
 
-The CONTRIBUTING.md file appears under a section named “Changes not staged for commit” — which means that a file that is tracked has been modified in the working directory but not yet staged. To stage it, you run the git add command.
+The CONTRIBUTING.md file appears under a section named “Changes not staged for commit” — which means that a file that is tracked has been modified in the working directory but not yet staged. To stage it, you run the git add command.  
+It turns out that Git stages a file exactly as it is when you run the git add command.  
+If you modify a file after you run git add, you have to run git add again to stage the latest version of the file.
