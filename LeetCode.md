@@ -1,0 +1,315 @@
+1 Two Sum https://leetcode.com/problems/two-sum/discuss/1576863/C%2B%2B-solution
+
+3 Longest Substring Without Repeating Characters https://leetcode.com/problems/longest-substring-without-repeating-characters/discuss/1507868/C%2B%2B-solution-with-explanation
+
+4 Median of Two Sorted Arrays https://leetcode.com/problems/median-of-two-sorted-arrays/discuss/1628065/C%2B%2B-solution-with-explanation
+
+5 Longest Palindromic Substring https://leetcode.com/problems/longest-palindromic-substring/discuss/1518715/C%2B%2B-solution
+
+21 Merge Two Sorted Lists https://leetcode.com/problems/merge-two-sorted-lists/discuss/1576894/C%2B%2B-solution
+
+22 Generate Parentheses https://leetcode.com/problems/generate-parentheses/discuss/1480309/C%2B%2B-solution
+
+23 Merge k Sorted Lists https://leetcode.com/problems/merge-k-sorted-lists/discuss/1521743/C%2B%2B-merge-sort-solution-with-explanation
+
+24 Swap Nodes in Pairs https://leetcode.com/problems/swap-nodes-in-pairs/discuss/1560139/C%2B%2B-solution
+
+25 Reverse Nodes in k-Group https://leetcode.com/problems/reverse-nodes-in-k-group/discuss/1539110/C%2B%2B-solution
+
+27 Remove Element https://leetcode.com/problems/remove-element/discuss/1537465/C%2B%2B-solution
+
+33 Search in Rotated Sorted Array https://leetcode.com/problems/search-in-rotated-sorted-array/discuss/1544726/simple-C%2B%2B-solution-with-explanation
+
+36 Valid Sudoku https://leetcode.com/problems/valid-sudoku/discuss/1571027/C%2B%2B-solution-with-bitmask
+
+37 Sudoku Solver https://leetcode.com/problems/sudoku-solver/discuss/1558194/C%2B%2B-bitmask-solution-beats-100
+
+41 First Missing Positive https://leetcode.com/problems/first-missing-positive/discuss/1480252/C%2B%2B-solution-with-explanation
+
+43 Multiply Strings https://leetcode.com/problems/multiply-strings/discuss/1529332/C%2B%2B-solution-with-explanation
+
+44 Wildcard Matching https://leetcode.com/problems/wildcard-matching/discuss/1573555/C%2B%2B-solution
+
+46 Permutations https://leetcode.com/problems/permutations/discuss/1531809/C%2B%2B-solution-with-explanation
+
+48 Rotate Image https://leetcode.com/problems/rotate-image/discuss/1629380/C%2B%2B-solution
+
+49 Group Anagrams https://leetcode.com/problems/group-anagrams/discuss/1517089/C%2B%2B-solution
+
+50 Pow(x, n) https://leetcode.com/problems/powx-n/discuss/1532589/C%2B%2B-solution-with-explanation
+
+52 N-Queens II https://leetcode.com/problems/n-queens-ii/discuss/1348835/C%2B%2B-bit-mask-solution
+
+53 Maximum Subarray https://leetcode.com/problems/maximum-subarray/discuss/1622611/C%2B%2B-solution-with-explanation
+
+54 Spiral Matrix https://leetcode.com/problems/spiral-matrix/discuss/1550043/C%2B%2B-solution-with-explanation
+
+56 Merge Intervals https://leetcode.com/problems/merge-intervals/discuss/1520489/C%2B%2B-solution
+
+64 Minimum Path Sum https://leetcode.com/problems/minimum-path-sum/discuss/1626179/C%2B%2B-solution-with-explanation
+
+70 Climbing Stairs https://leetcode.com/problems/climbing-stairs/discuss/1515262/C%2B%2B-solution
+
+72 Edit Distance https://leetcode.com/problems/edit-distance/discuss/1517075/C%2B%2B-solution-with-explanation
+
+77 Combinations https://leetcode.com/problems/combinations/discuss/1515269/C%2B%2B-solution
+
+79 Word Search https://leetcode.com/problems/word-search/discuss/1575121/C%2B%2B-solution
+
+84 Largest Rectangle in Histogram https://leetcode.com/problems/largest-rectangle-in-histogram/discuss/1518701/C%2B%2B-solution-with-explanation
+
+94 Binary Tree Inorder Traversal https://leetcode.com/problems/binary-tree-inorder-traversal/discuss/1510041/C%2B%2B-solution
+
+95 Unique Binary Search Trees II https://leetcode.com/problems/unique-binary-search-trees-ii/discuss/1567870/C%2B%2B-solution
+
+96 Unique Binary Search Trees https://leetcode.com/problems/unique-binary-search-trees/discuss/1565971/C%2B%2B-solution-with-explanation
+
+98 Validate Binary Search Tree https://leetcode.com/problems/validate-binary-search-tree/discuss/1569312/C%2B%2B-solution-and-explanation
+
+99 Recover Binary Search Tree https://leetcode.com/problems/recover-binary-search-tree/discuss/1534309/C%2B%2B-solution-with-easy-to-understand-explanation
+
+100 Same Tree https://leetcode.com/problems/same-tree/discuss/1540742/C%2B%2B-solution
+
+102 Binary Tree Level Order Traversal https://leetcode.com/problems/binary-tree-level-order-traversal/discuss/1510063/C%2B%2B-solution
+
+103 Binary Tree Zigzag Level Order Traversal https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/discuss/1515251/C%2B%2B-solution
+
+104 Maximum Depth of Binary Tree https://leetcode.com/problems/maximum-depth-of-binary-tree/discuss/1520309/C%2B%2B-solution
+
+108 Convert Sorted Array to Binary Search Tree https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/discuss/1577033/C%2B%2B-solution
+
+117 Populating Next Right Pointers in Each Node II https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/discuss/1532447/C%2B%2B-solution
+
+119 Pascal's Triangle II https://leetcode.com/problems/pascals-triangle-ii/discuss/1531019/C%2B%2B-solution
+
+121 Best Time to Buy and Sell Stock https://leetcode.com/problems/best-time-to-buy-and-sell-stock/discuss/1622568/C%2B%2B-solution
+
+122 Best Time to Buy and Sell Stock II https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/discuss/1633509/C%2B%2B-solution-with-explanation
+
+128 Longest Consecutive Sequence https://leetcode.com/problems/longest-consecutive-sequence/discuss/1518713/C%2B%2B-solution
+
+136 Single Number https://leetcode.com/problems/single-number/discuss/1622338/C%2B%2B-solution
+
+137 Single Number II https://leetcode.com/problems/single-number-ii/discuss/1631065/C%2B%2B-solution
+
+138 Copy List with Random Pointer https://leetcode.com/problems/copy-list-with-random-pointer/discuss/1515273/C%2B%2B-solution
+
+140 Word Break II https://leetcode.com/problems/word-break-ii/discuss/1615393/C-straightforward-solution
+
+146 LRU Cache https://leetcode.com/problems/lru-cache/discuss/1509943/C%2B%2B-solution
+
+151 Reverse Words in a String https://leetcode.com/problems/reverse-words-in-a-string/discuss/1539187/C%2B%2B-solution-with-explanation
+
+155 Min Stack https://leetcode.com/problems/min-stack/discuss/1529160/C%2B%2B-solution
+
+162 Find Peak Element https://leetcode.com/problems/find-peak-element/discuss/1640551/C%2B%2B-solution-with-explanation
+
+168 Excel Sheet Column Title https://leetcode.com/problems/excel-sheet-column-title/discuss/1467298/C%2B%2B-solution-with-explanation
+
+173 Binary Search Tree Iterator https://leetcode.com/problems/binary-search-tree-iterator/discuss/1510040/C%2B%2B-solution
+
+186 Reverse Words in a String II https://leetcode.com/problems/reverse-words-in-a-string-ii/discuss/1539230/C%2B%2B-solution
+
+198 House Robber https://leetcode.com/problems/house-robber/discuss/1517180/C%2B%2B-solution-with-explanation
+
+199 Binary Tree Right Side View https://leetcode.com/problems/binary-tree-right-side-view/discuss/1602275/C-simple-solution
+
+200 Number of Islands https://leetcode.com/problems/number-of-islands/discuss/1530902/C%2B%2B-solution
+
+206 Reverse Linked List https://leetcode.com/problems/reverse-linked-list/discuss/1539055/C%2B%2B-solution
+
+207 Course Schedule https://leetcode.com/problems/course-schedule/discuss/1515280/C%2B%2B-solution
+
+210 Course Schedule II https://leetcode.com/problems/course-schedule-ii/discuss/1516997/C%2B%2B-solution
+
+212 Word Search II https://leetcode.com/problems/word-search-ii/discuss/1576830/C%2B%2B-solution-with-explanation
+
+215 Kth Largest Element in an Array https://leetcode.com/problems/kth-largest-element-in-an-array/discuss/1518697/C%2B%2B-solution
+
+218 The Skyline Problem https://leetcode.com/problems/the-skyline-problem/discuss/1355837/24ms-C%2B%2B-solution-with-easy-to-understand-and-detailed-image-explanation
+
+224 Basic Calculator https://leetcode.com/problems/basic-calculator/discuss/1422578/C%2B%2B-straightforward-solution
+
+226 Invert Binary Tree https://leetcode.com/problems/invert-binary-tree/discuss/1622544/C%2B%2B-solution
+
+227 Basic Calculator II https://leetcode.com/problems/basic-calculator-ii/discuss/1579002/C%2B%2B-solution
+
+236 Lowest Common Ancestor of a Binary Tree https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/discuss/1509838/Easy-to-understand-C%2B%2B-solution-with-explanation
+
+240 Search a 2D Matrix II https://leetcode.com/problems/search-a-2d-matrix-ii/discuss/1542587/C%2B%2B-solution-with-explanation
+
+249 Group Shifted Strings https://leetcode.com/problems/group-shifted-strings/discuss/1611927/C-solution
+
+253 Meeting Rooms II https://leetcode.com/problems/meeting-rooms-ii/discuss/1520466/C%2B%2B-solution-with-explanation
+
+260 Single Number III https://leetcode.com/problems/single-number-iii/discuss/1634875/C%2B%2B-solution
+
+271 Encode and Decode Strings https://leetcode.com/problems/encode-and-decode-strings/discuss/1580581/C%2B%2B-solution
+
+274 H-Index https://leetcode.com/problems/h-index/discuss/1637012/C%2B%2B-solution-with-explanation
+
+275 H-Index II https://leetcode.com/problems/h-index-ii/discuss/1638812/C%2B%2B-solution
+
+277 Find the Celebrity https://leetcode.com/problems/find-the-celebrity/discuss/1517084/C%2B%2B-solution-with-explanation
+
+295 Find Median from Data Stream https://leetcode.com/problems/find-median-from-data-stream/discuss/1473941/C%2B%2B-solution-with-detailed-explanation
+
+297 Serialize and Deserialize Binary Tree https://leetcode.com/problems/serialize-and-deserialize-binary-tree/discuss/1582207/C%2B%2B-pre-order-traversal-serialization
+
+301 Remove Invalid Parentheses https://leetcode.com/problems/remove-invalid-parentheses/discuss/1616052/C-solution
+
+312 Burst Balloons https://leetcode.com/problems/burst-balloons/discuss/1515260/C%2B%2B-solution
+
+314 Binary Tree Vertical Order Traversal https://leetcode.com/problems/binary-tree-vertical-order-traversal/discuss/1593809/C-solution
+
+317 Shortest Distance from All Buildings https://leetcode.com/problems/shortest-distance-from-all-buildings/discuss/1611849/C-solution
+
+322 Coin Change https://leetcode.com/problems/coin-change/discuss/1515266/C%2B%2B-solution
+
+333 Largest BST Subtree https://leetcode.com/problems/largest-bst-subtree/discuss/1496596/C%2B%2B-solution-with-explanation
+
+339 Nested List Weight Sum https://leetcode.com/problems/nested-list-weight-sum/discuss/1606910/C-solution
+
+344 Reverse String https://leetcode.com/problems/reverse-string/discuss/1539114/C%2B%2B-solution
+
+347 Top K Frequent Elements https://leetcode.com/problems/top-k-frequent-elements/discuss/1619083/C-solution
+
+348 Design Tic-Tac-Toe https://leetcode.com/problems/design-tic-tac-toe/discuss/1583986/C%2B%2B-solution
+
+371 Sum of Two Integers https://leetcode.com/problems/sum-of-two-integers/discuss/1558469/C%2B%2B-solution-with-detailed-explanation
+
+384 Shuffle an Array https://leetcode.com/problems/shuffle-an-array/discuss/1585516/C%2B%2B-solution
+
+386 Lexicographical Numbers https://leetcode.com/problems/lexicographical-numbers/discuss/1504174/C%2B%2B-solution-with-explanation
+
+394 Decode String https://leetcode.com/problems/decode-string/discuss/1454939/Easy-to-understand-C%2B%2B-solution
+
+415 Add Strings https://leetcode.com/problems/add-strings/discuss/1605235/C-solution
+
+419 Battleships in a Board https://leetcode.com/problems/battleships-in-a-board/discuss/1510034/C%2B%2B-solution
+
+426 Convert Binary Search Tree to Sorted Doubly Linked List https://leetcode.com/problems/convert-binary-search-tree-to-sorted-doubly-linked-list/discuss/1515270/C%2B%2B-solution
+
+428 Serialize and Deserialize N-ary Tree https://leetcode.com/problems/serialize-and-deserialize-n-ary-tree/discuss/1589481/C-simple-base-64-encoding-solution
+
+443 String Compression https://leetcode.com/problems/string-compression/discuss/1552163/C%2B%2B-solution
+
+445 Add Two Numbers II https://leetcode.com/problems/add-two-numbers-ii/discuss/1422453/C%2B%2B-solution-with-string
+
+449 Serialize and Deserialize BST https://leetcode.com/problems/serialize-and-deserialize-bst/discuss/1589408/C-base-64-encoding-solution
+
+459 Repeated Substring Pattern https://leetcode.com/problems/repeated-substring-pattern/discuss/1325804/Simple-C%2B%2B-solution-with-detailed-explanation
+
+460 LFU Cache https://leetcode.com/problems/lfu-cache/discuss/1518705/C%2B%2B-solution-with-explanation
+
+462 Minimum Moves to Equal Array Elements II https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/discuss/1529147/C%2B%2B-solution
+
+471 Encode String with Shortest Length https://leetcode.com/problems/encode-string-with-shortest-length/discuss/1466329/Fast-C%2B%2B-solution-with-explanation
+
+489 Robot Room Cleaner https://leetcode.com/problems/robot-room-cleaner/discuss/1540721/C%2B%2B-solution
+
+509 Fibonacci Number https://leetcode.com/problems/fibonacci-number/discuss/1517079/C%2B%2B-solution
+
+523 Continuous Subarray Sum https://leetcode.com/problems/continuous-subarray-sum/discuss/1617566/C-solution-with-explanation
+
+528 Random Pick with Weight https://leetcode.com/problems/random-pick-with-weight/discuss/1599783/C-solution
+
+531 Lonely Pixel I https://leetcode.com/problems/lonely-pixel-i/discuss/1518711/C%2B%2B-solution-with-explanation
+
+540 Single Element in a Sorted Array https://leetcode.com/problems/single-element-in-a-sorted-array/discuss/1546543/C%2B%2B-solution-with-explanation
+
+543 Diameter of Binary Tree https://leetcode.com/problems/diameter-of-binary-tree/discuss/1609008/C-solution
+
+545 Boundary of Binary Tree https://leetcode.com/problems/boundary-of-binary-tree/discuss/1515254/C%2B%2B-solution
+
+560 Subarray Sum Equals K https://leetcode.com/problems/subarray-sum-equals-k/discuss/1556059/C%2B%2B-solution
+
+564 Find the Closest Palindrome https://leetcode.com/problems/find-the-closest-palindrome/discuss/1477308/C%2B%2B-solution-with-explanation
+
+582 Kill Process https://leetcode.com/problems/kill-process/discuss/1518695/C%2B%2B-solution
+
+658 Find K Closest Elements https://leetcode.com/problems/find-k-closest-elements/discuss/1473787/C%2B%2B-solution-with-expalantion
+
+670 Maximum Swap https://leetcode.com/problems/maximum-swap/discuss/1603485/C-solution-with-detailed-explanation
+
+680 Valid Palindrome II https://leetcode.com/problems/valid-palindrome-ii/discuss/1592147/C-solution
+
+692 Top K Frequent Words https://leetcode.com/problems/top-k-frequent-words/discuss/1563652/C%2B%2B-solution
+
+700 Search in a Binary Search Tree https://leetcode.com/problems/search-in-a-binary-search-tree/discuss/1542693/C%2B%2B-solution
+
+706 Design HashMap https://leetcode.com/problems/design-hashmap/discuss/1275920/C%2B%2B-AVL-tree
+
+708 Insert into a Sorted Circular Linked List https://leetcode.com/problems/insert-into-a-sorted-circular-linked-list/discuss/1488607/C%2B%2B-solution
+
+716 Max Stack https://leetcode.com/problems/max-stack/discuss/1520438/C%2B%2B-solution
+
+721 Accounts Merge https://leetcode.com/problems/accounts-merge/discuss/1420587/C%2B%2B-solution-with-explanation
+
+767 Reorganize String https://leetcode.com/problems/reorganize-string/discuss/1538940/C%2B%2B-solution
+
+768 Max Chunks To Make Sorted II https://leetcode.com/problems/max-chunks-to-make-sorted-ii/discuss/1518775/C%2B%2B-solution-with-explanation
+
+769 Max Chunks To Make Sorted https://leetcode.com/problems/max-chunks-to-make-sorted/discuss/1518724/C%2B%2B-solution-with-explanation
+
+779 K-th Symbol in Grammar https://leetcode.com/problems/k-th-symbol-in-grammar/discuss/1517185/C%2B%2B-solution-with-explanation
+
+796 Rotate String https://leetcode.com/problems/rotate-string/discuss/1540737/C%2B%2B-solution-with-explanation
+
+827 Making A Large Island https://leetcode.com/problems/making-a-large-island/discuss/1598222/c-solution
+
+836 Rectangle Overlap https://leetcode.com/problems/rectangle-overlap/discuss/1537446/C%2B%2B-solution
+
+912 Sort an Array https://leetcode.com/problems/sort-an-array/discuss/1344485/C%2B%2B-A-comparison-between-different-sorting-implementations
+
+915 Partition Array into Disjoint Intervals https://leetcode.com/problems/partition-array-into-disjoint-intervals/discuss/1530974/C%2B%2B-solution
+
+921 Minimum Add to Make Parentheses Valid https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/discuss/1596907/C-solution
+
+931 Minimum Falling Path Sum https://leetcode.com/problems/minimum-falling-path-sum/discuss/1624130/C%2B%2B-solution-with-explanation
+
+934 Shortest Bridge https://leetcode.com/problems/shortest-bridge/discuss/1546458/C%2B%2B-solution
+
+938 Range Sum of BST https://leetcode.com/problems/range-sum-of-bst/discuss/1593521/C-solution
+
+953 Verifying an Alien Dictionary https://leetcode.com/problems/verifying-an-alien-dictionary/discuss/1642486/C%2B%2B-solution
+
+973 K Closest Points to Origin https://leetcode.com/problems/k-closest-points-to-origin/discuss/1595119/C-solution
+
+1047 Remove All Adjacent Duplicates In String https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/discuss/1632109/C%2B%2B-solution
+
+1239 Maximum Length of a Concatenated String with Unique Characters https://leetcode.com/problems/maximum-length-of-a-concatenated-string-with-unique-characters/discuss/1520390/C%2B%2B-fast-bit-masking-solution-with-explanation
+
+1249 Minimum Remove to Make Valid Parentheses https://leetcode.com/problems/minimum-remove-to-make-valid-parentheses/discuss/1590908/C-solution
+
+1304 Find N Unique Integers Sum up to Zero https://leetcode.com/problems/find-n-unique-integers-sum-up-to-zero/discuss/1517082/C%2B%2B-solution
+
+1312 Minimum Insertion Steps to Make a String Palindrome https://leetcode.com/problems/minimum-insertion-steps-to-make-a-string-palindrome/discuss/1527512/C%2B%2B-solution-with-explanation
+
+1344 Angle Between Hands of a Clock https://leetcode.com/problems/angle-between-hands-of-a-clock/discuss/1510028/C%2B%2B-solution
+
+1419 Minimum Number of Frogs Croaking https://leetcode.com/problems/minimum-number-of-frogs-croaking/discuss/1621048/C%2B%2B-solution-with-explanation
+
+1448 Count Good Nodes in Binary Tree https://leetcode.com/problems/count-good-nodes-in-binary-tree/discuss/1515276/C%2B%2B-solution
+
+1466 Reorder Routes to Make All Paths Lead to the City Zero https://leetcode.com/problems/reorder-routes-to-make-all-paths-lead-to-the-city-zero/discuss/1537739/C%2B%2B-solution-with-explanation
+
+1522 Diameter of N-Ary Tree https://leetcode.com/problems/diameter-of-n-ary-tree/discuss/1517072/C%2B%2B-solution
+
+1570 Dot Product of Two Sparse Vectors https://leetcode.com/problems/dot-product-of-two-sparse-vectors/discuss/1592185/C-solution
+
+1576 Replace All ?'s to Avoid Consecutive Repeating Characters https://leetcode.com/problems/replace-all-s-to-avoid-consecutive-repeating-characters/discuss/1254281/C%2B%2B-solution
+
+1578 Minimum Deletion Cost to Avoid Repeating Letters https://leetcode.com/problems/minimum-deletion-cost-to-avoid-repeating-letters/discuss/1253542/C%2B%2B-solution-with-explanation
+
+1615 Maximal Network Rank https://leetcode.com/problems/maximal-network-rank/discuss/1520297/C%2B%2B-solution-with-explanation
+
+1647 Minimum Deletions to Make Character Frequencies Unique https://leetcode.com/problems/minimum-deletions-to-make-character-frequencies-unique/discuss/1527404/C%2B%2B-solution-with-explanation
+
+1650 Lowest Common Ancestor of a Binary Tree III https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree-iii/discuss/1593563/C-solution-with-explanation
+
+1703 Minimum Adjacent Swaps for K Consecutive Ones https://leetcode.com/problems/minimum-adjacent-swaps-for-k-consecutive-ones/discuss/1522931/C%2B%2B-solution-with-detailed-explanation
+
+1762 Buildings With an Ocean View https://leetcode.com/problems/buildings-with-an-ocean-view/discuss/1592155/C-solution
+
+1822 Sign of the Product of an Array https://leetcode.com/problems/sign-of-the-product-of-an-array/discuss/1546497/C%2B%2B-solution
