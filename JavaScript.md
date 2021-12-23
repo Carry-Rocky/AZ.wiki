@@ -1,0 +1,1 @@
+To show .ejs file in Visual Studio Code properly: https://github.com/microsoft/vscode/issues/51118
