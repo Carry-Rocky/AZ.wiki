@@ -210,6 +210,8 @@ Here are my solutions to some of the questions:
 
 489 Robot Room Cleaner https://leetcode.com/problems/robot-room-cleaner/discuss/1540721/C%2B%2B-solution
 
+498 Diagonal Traverse https://leetcode.com/problems/diagonal-traverse/discuss/1644184/C%2B%2B-straightforward-solution
+
 509 Fibonacci Number https://leetcode.com/problems/fibonacci-number/discuss/1517079/C%2B%2B-solution
 
 523 Continuous Subarray Sum https://leetcode.com/problems/continuous-subarray-sum/discuss/1617566/C-solution-with-explanation
