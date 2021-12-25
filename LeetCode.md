@@ -250,6 +250,8 @@ Here are my solutions to some of the questions:
 
 721 Accounts Merge https://leetcode.com/problems/accounts-merge/discuss/1420587/C%2B%2B-solution-with-explanation
 
+766 Toeplitz Matrix https://leetcode.com/problems/toeplitz-matrix/discuss/1645739/C%2B%2B-solution
+
 767 Reorganize String https://leetcode.com/problems/reorganize-string/discuss/1538940/C%2B%2B-solution
 
 768 Max Chunks To Make Sorted II https://leetcode.com/problems/max-chunks-to-make-sorted-ii/discuss/1518775/C%2B%2B-solution-with-explanation
