@@ -262,6 +262,8 @@ Here are my solutions to some of the questions:
 
 779 K-th Symbol in Grammar https://leetcode.com/problems/k-th-symbol-in-grammar/discuss/1517185/C%2B%2B-solution-with-explanation
 
+791 Custom Sort String https://leetcode.com/problems/custom-sort-string/discuss/1649480/C%2B%2B-solution-with-explanation
+
 796 Rotate String https://leetcode.com/problems/rotate-string/discuss/1540737/C%2B%2B-solution-with-explanation
 
 827 Making A Large Island https://leetcode.com/problems/making-a-large-island/discuss/1598222/c-solution
