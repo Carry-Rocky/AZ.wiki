@@ -28,6 +28,8 @@ Here are my solutions to some of the questions:
 
 41 First Missing Positive https://leetcode.com/problems/first-missing-positive/discuss/1480252/C%2B%2B-solution-with-explanation
 
+42 Trapping Rain Water https://leetcode.com/problems/trapping-rain-water/discuss/1651549/C%2B%2B-solution-with-explanation
+
 43 Multiply Strings https://leetcode.com/problems/multiply-strings/discuss/1529332/C%2B%2B-solution-with-explanation
 
 44 Wildcard Matching https://leetcode.com/problems/wildcard-matching/discuss/1573555/C%2B%2B-solution
