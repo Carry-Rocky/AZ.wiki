@@ -1,0 +1,1 @@
+Vertex Specification: https://www.khronos.org/opengl/wiki/Vertex_Specification
