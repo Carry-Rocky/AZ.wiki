@@ -106,6 +106,8 @@ Here are my solutions to some of the questions:
 
 151 Reverse Words in a String https://leetcode.com/problems/reverse-words-in-a-string/discuss/1539187/C%2B%2B-solution-with-explanation
 
+152 Maximum Product Subarray https://leetcode.com/problems/maximum-product-subarray/discuss/1653889/C%2B%2B-solution
+
 155 Min Stack https://leetcode.com/problems/min-stack/discuss/1529160/C%2B%2B-solution
 
 162 Find Peak Element https://leetcode.com/problems/find-peak-element/discuss/1640551/C%2B%2B-solution-with-explanation
