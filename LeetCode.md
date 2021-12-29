@@ -290,6 +290,8 @@ Here are my solutions to some of the questions:
 
 973 K Closest Points to Origin https://leetcode.com/problems/k-closest-points-to-origin/discuss/1595119/C-solution
 
+1004 Max Consecutive Ones III https://leetcode.com/problems/max-consecutive-ones-iii/discuss/1654030/C%2B%2B-solution
+
 1047 Remove All Adjacent Duplicates In String https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/discuss/1632109/C%2B%2B-solution
 
 1239 Maximum Length of a Concatenated String with Unique Characters https://leetcode.com/problems/maximum-length-of-a-concatenated-string-with-unique-characters/discuss/1520390/C%2B%2B-fast-bit-masking-solution-with-explanation
