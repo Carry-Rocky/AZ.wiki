@@ -154,6 +154,8 @@ Here are my solutions to some of the questions:
 
 271 Encode and Decode Strings https://leetcode.com/problems/encode-and-decode-strings/discuss/1580581/C%2B%2B-solution
 
+273 Integer to English Words https://leetcode.com/problems/integer-to-english-words/discuss/1657437/C%2B%2B-straightforward-solution
+
 274 H-Index https://leetcode.com/problems/h-index/discuss/1637012/C%2B%2B-solution-with-explanation
 
 275 H-Index II https://leetcode.com/problems/h-index-ii/discuss/1638812/C%2B%2B-solution
