@@ -274,6 +274,8 @@ Here are my solutions to some of the questions:
 
 827 Making A Large Island https://leetcode.com/problems/making-a-large-island/discuss/1598222/c-solution
 
+828 Count Unique Characters of All Substrings of a Given String https://leetcode.com/problems/count-unique-characters-of-all-substrings-of-a-given-string/discuss/1659160/C%2B%2B-solution
+
 836 Rectangle Overlap https://leetcode.com/problems/rectangle-overlap/discuss/1537446/C%2B%2B-solution
 
 907 Sum of Subarray Minimums https://leetcode.com/problems/sum-of-subarray-minimums/discuss/1655673/C%2B%2B-solution
