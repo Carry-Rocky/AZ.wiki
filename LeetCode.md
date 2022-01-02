@@ -290,6 +290,8 @@ Here are my solutions to some of the questions:
 
 934 Shortest Bridge https://leetcode.com/problems/shortest-bridge/discuss/1546458/C%2B%2B-solution
 
+937 Reorder Data in Log Files https://leetcode.com/problems/reorder-data-in-log-files/discuss/1660810/C%2B%2B-solution
+
 938 Range Sum of BST https://leetcode.com/problems/range-sum-of-bst/discuss/1593521/C-solution
 
 953 Verifying an Alien Dictionary https://leetcode.com/problems/verifying-an-alien-dictionary/discuss/1642486/C%2B%2B-solution
