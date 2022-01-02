@@ -310,6 +310,8 @@ Here are my solutions to some of the questions:
 
 1249 Minimum Remove to Make Valid Parentheses https://leetcode.com/problems/minimum-remove-to-make-valid-parentheses/discuss/1590908/C-solution
 
+1268 Search Suggestions System https://leetcode.com/problems/search-suggestions-system/discuss/1661473/C%2B%2B-solution-with-Trie
+
 1304 Find N Unique Integers Sum up to Zero https://leetcode.com/problems/find-n-unique-integers-sum-up-to-zero/discuss/1517082/C%2B%2B-solution
 
 1312 Minimum Insertion Steps to Make a String Palindrome https://leetcode.com/problems/minimum-insertion-steps-to-make-a-string-palindrome/discuss/1527512/C%2B%2B-solution-with-explanation
