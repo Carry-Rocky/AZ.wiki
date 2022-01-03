@@ -343,3 +343,5 @@ Here are my solutions to some of the questions:
 1762 Buildings With an Ocean View https://leetcode.com/problems/buildings-with-an-ocean-view/discuss/1592155/C-solution
 
 1822 Sign of the Product of an Array https://leetcode.com/problems/sign-of-the-product-of-an-array/discuss/1546497/C%2B%2B-solution
+
+2104 Sum of Subarray Ranges https://leetcode.com/problems/sum-of-subarray-ranges/discuss/1663402/C%2B%2B-solution
