@@ -312,7 +312,7 @@ Here are my solutions to some of the questions:
 
 1268 Search Suggestions System https://leetcode.com/problems/search-suggestions-system/discuss/1661473/C%2B%2B-solution-with-Trie
 
-1282 Group the People Given the Group Size They Belong To https://leetcode.com/problems/group-the-people-given-the-group-size-they-belong-to/discuss/1665496/C%2B%2B-solution
+1282 Group the People Given the Group Size They Belong To https://leetcode.com/problems/group-the-people-given-the-group-size-they-belong-to/discuss/1665496/C%2B%2B-solution-with-explanation
 
 1304 Find N Unique Integers Sum up to Zero https://leetcode.com/problems/find-n-unique-integers-sum-up-to-zero/discuss/1517082/C%2B%2B-solution
 
