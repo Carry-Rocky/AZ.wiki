@@ -248,6 +248,8 @@ Here are my solutions to some of the questions:
 
 692 Top K Frequent Words https://leetcode.com/problems/top-k-frequent-words/discuss/1563652/C%2B%2B-solution
 
+696 Count Binary Substrings https://leetcode.com/problems/count-binary-substrings/discuss/1667870/C%2B%2B-solution
+
 700 Search in a Binary Search Tree https://leetcode.com/problems/search-in-a-binary-search-tree/discuss/1542693/C%2B%2B-solution
 
 706 Design HashMap https://leetcode.com/problems/design-hashmap/discuss/1275920/C%2B%2B-AVL-tree
