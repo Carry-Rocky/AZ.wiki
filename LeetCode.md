@@ -344,6 +344,8 @@ Here are my solutions to some of the questions:
 
 1703 Minimum Adjacent Swaps for K Consecutive Ones https://leetcode.com/problems/minimum-adjacent-swaps-for-k-consecutive-ones/discuss/1522931/C%2B%2B-solution-with-detailed-explanation
 
+1710 Maximum Units on a Truck https://leetcode.com/problems/maximum-units-on-a-truck/discuss/1667831/C%2B%2B-solution
+
 1762 Buildings With an Ocean View https://leetcode.com/problems/buildings-with-an-ocean-view/discuss/1592155/C-solution
 
 1822 Sign of the Product of an Array https://leetcode.com/problems/sign-of-the-product-of-an-array/discuss/1546497/C%2B%2B-solution
