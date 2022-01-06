@@ -288,6 +288,8 @@ Here are my solutions to some of the questions:
 
 921 Minimum Add to Make Parentheses Valid https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/discuss/1596907/C-solution
 
+926 Flip String to Monotone Increasing https://leetcode.com/problems/flip-string-to-monotone-increasing/discuss/1669705/C%2B%2B-solution-with-explanation
+
 931 Minimum Falling Path Sum https://leetcode.com/problems/minimum-falling-path-sum/discuss/1624130/C%2B%2B-solution-with-explanation
 
 934 Shortest Bridge https://leetcode.com/problems/shortest-bridge/discuss/1546458/C%2B%2B-solution
