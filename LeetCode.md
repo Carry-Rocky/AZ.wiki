@@ -330,6 +330,8 @@ Here are my solutions to some of the questions:
 
 1466 Reorder Routes to Make All Paths Lead to the City Zero https://leetcode.com/problems/reorder-routes-to-make-all-paths-lead-to-the-city-zero/discuss/1537739/C%2B%2B-solution-with-explanation
 
+1492 The kth Factor of n https://leetcode.com/problems/the-kth-factor-of-n/discuss/1672169/C%2B%2B-solution
+
 1507 Reformat Date https://leetcode.com/problems/reformat-date/discuss/1665457/C%2B%2B-solution
 
 1522 Diameter of N-Ary Tree https://leetcode.com/problems/diameter-of-n-ary-tree/discuss/1517072/C%2B%2B-solution
