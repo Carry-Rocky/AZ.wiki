@@ -186,6 +186,8 @@ Here are my solutions to some of the questions:
 
 348 Design Tic-Tac-Toe https://leetcode.com/problems/design-tic-tac-toe/discuss/1583986/C%2B%2B-solution
 
+370 Range Addition https://leetcode.com/problems/range-addition/discuss/1679365/C%2B%2B-solution-with-explanation
+
 371 Sum of Two Integers https://leetcode.com/problems/sum-of-two-integers/discuss/1558469/C%2B%2B-solution-with-detailed-explanation
 
 384 Shuffle an Array https://leetcode.com/problems/shuffle-an-array/discuss/1585516/C%2B%2B-solution
