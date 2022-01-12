@@ -218,6 +218,8 @@ Here are my solutions to some of the questions:
 
 471 Encode String with Shortest Length https://leetcode.com/problems/encode-string-with-shortest-length/discuss/1466329/Fast-C%2B%2B-solution-with-explanation
 
+472 Concatenated Words https://leetcode.com/problems/concatenated-words/discuss/1684185/C%2B%2B-trie-solution-with-explanation
+
 489 Robot Room Cleaner https://leetcode.com/problems/robot-room-cleaner/discuss/1540721/C%2B%2B-solution
 
 498 Diagonal Traverse https://leetcode.com/problems/diagonal-traverse/discuss/1644184/C%2B%2B-straightforward-solution
