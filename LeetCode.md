@@ -54,6 +54,8 @@ Here are my solutions to some of the questions:
 
 70 Climbing Stairs https://leetcode.com/problems/climbing-stairs/discuss/1515262/C%2B%2B-solution
 
+71 Simplify Path https://leetcode.com/problems/simplify-path/discuss/1686296/C%2B%2B-solution
+
 72 Edit Distance https://leetcode.com/problems/edit-distance/discuss/1517075/C%2B%2B-solution-with-explanation
 
 77 Combinations https://leetcode.com/problems/combinations/discuss/1515269/C%2B%2B-solution
