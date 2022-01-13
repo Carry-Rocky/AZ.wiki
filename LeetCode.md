@@ -364,6 +364,8 @@ Here are my solutions to some of the questions:
 
 1710 Maximum Units on a Truck https://leetcode.com/problems/maximum-units-on-a-truck/discuss/1667831/C%2B%2B-solution
 
+1761 Minimum Degree of a Connected Trio in a Graph https://leetcode.com/problems/minimum-degree-of-a-connected-trio-in-a-graph/discuss/1686808/C%2B%2B-solution
+
 1762 Buildings With an Ocean View https://leetcode.com/problems/buildings-with-an-ocean-view/discuss/1592155/C-solution
 
 1822 Sign of the Product of an Array https://leetcode.com/problems/sign-of-the-product-of-an-array/discuss/1546497/C%2B%2B-solution
