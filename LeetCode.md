@@ -314,6 +314,8 @@ Here are my solutions to some of the questions:
 
 1047 Remove All Adjacent Duplicates In String https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/discuss/1632109/C%2B%2B-solution
 
+1151 Minimum Swaps to Group All 1's Together https://leetcode.com/problems/minimum-swaps-to-group-all-1s-together/discuss/1690808/C%2B%2B-solution
+
 1152 Analyze User Website Visit Pattern https://leetcode.com/problems/analyze-user-website-visit-pattern/discuss/1657699/C%2B%2B-solution
 
 1167 Minimum Cost to Connect Sticks https://leetcode.com/problems/minimum-cost-to-connect-sticks/discuss/1674169/C%2B%2B-solution
