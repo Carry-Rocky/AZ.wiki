@@ -370,6 +370,8 @@ Here are my solutions to some of the questions:
 
 1710 Maximum Units on a Truck https://leetcode.com/problems/maximum-units-on-a-truck/discuss/1667831/C%2B%2B-solution
 
+1730 Shortest Path to Get Food https://leetcode.com/problems/shortest-path-to-get-food/discuss/1696305/C%2B%2B-solution-with-explanation
+
 1761 Minimum Degree of a Connected Trio in a Graph https://leetcode.com/problems/minimum-degree-of-a-connected-trio-in-a-graph/discuss/1686808/C%2B%2B-solution
 
 1762 Buildings With an Ocean View https://leetcode.com/problems/buildings-with-an-ocean-view/discuss/1592155/C-solution
