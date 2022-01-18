@@ -200,6 +200,8 @@ Here are my solutions to some of the questions:
 
 394 Decode String https://leetcode.com/problems/decode-string/discuss/1454939/Easy-to-understand-C%2B%2B-solution
 
+408 Valid Word Abbreviation https://leetcode.com/problems/valid-word-abbreviation/discuss/1698396/C%2B%2B-solution
+
 415 Add Strings https://leetcode.com/problems/add-strings/discuss/1605235/C-solution
 
 419 Battleships in a Board https://leetcode.com/problems/battleships-in-a-board/discuss/1510034/C%2B%2B-solution
