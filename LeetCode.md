@@ -312,6 +312,8 @@ Here are my solutions to some of the questions:
 
 973 K Closest Points to Origin https://leetcode.com/problems/k-closest-points-to-origin/discuss/1595119/C-solution
 
+987 Vertical Order Traversal of a Binary Tree https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/discuss/1701255/C%2B%2B-solution-with-unordered_map-multiset-and-pair
+
 1004 Max Consecutive Ones III https://leetcode.com/problems/max-consecutive-ones-iii/discuss/1654030/C%2B%2B-solution
 
 1047 Remove All Adjacent Duplicates In String https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/discuss/1632109/C%2B%2B-solution
