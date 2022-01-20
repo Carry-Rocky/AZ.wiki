@@ -20,6 +20,8 @@ Here are my solutions to some of the questions:
 
 27 Remove Element https://leetcode.com/problems/remove-element/discuss/1537465/C%2B%2B-solution
 
+31 Next Permutation https://leetcode.com/problems/next-permutation/discuss/1703706/C%2B%2B-solution-with-detailed-explanation
+
 33 Search in Rotated Sorted Array https://leetcode.com/problems/search-in-rotated-sorted-array/discuss/1544726/simple-C%2B%2B-solution-with-explanation
 
 36 Valid Sudoku https://leetcode.com/problems/valid-sudoku/discuss/1571027/C%2B%2B-solution-with-bitmask
