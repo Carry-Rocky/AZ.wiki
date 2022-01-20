@@ -54,6 +54,8 @@ Here are my solutions to some of the questions:
 
 64 Minimum Path Sum https://leetcode.com/problems/minimum-path-sum/discuss/1626179/C%2B%2B-solution-with-explanation
 
+65 Valid Number https://leetcode.com/problems/valid-number/discuss/1703902/C%2B%2B-solution
+
 70 Climbing Stairs https://leetcode.com/problems/climbing-stairs/discuss/1515262/C%2B%2B-solution
 
 71 Simplify Path https://leetcode.com/problems/simplify-path/discuss/1686296/C%2B%2B-solution
