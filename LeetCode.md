@@ -62,6 +62,8 @@ Here are my solutions to some of the questions:
 
 72 Edit Distance https://leetcode.com/problems/edit-distance/discuss/1517075/C%2B%2B-solution-with-explanation
 
+76 Minimum Window Substring https://leetcode.com/problems/minimum-window-substring/discuss/1710962/C%2B%2B-solution
+
 77 Combinations https://leetcode.com/problems/combinations/discuss/1515269/C%2B%2B-solution
 
 79 Word Search https://leetcode.com/problems/word-search/discuss/1575121/C%2B%2B-solution
