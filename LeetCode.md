@@ -174,6 +174,8 @@ Here are my solutions to some of the questions:
 
 277 Find the Celebrity https://leetcode.com/problems/find-the-celebrity/discuss/1517084/C%2B%2B-solution-with-explanation
 
+282 Expression Add Operators https://leetcode.com/problems/expression-add-operators/discuss/1711598/C%2B%2B-solution
+
 295 Find Median from Data Stream https://leetcode.com/problems/find-median-from-data-stream/discuss/1473941/C%2B%2B-solution-with-detailed-explanation
 
 297 Serialize and Deserialize Binary Tree https://leetcode.com/problems/serialize-and-deserialize-binary-tree/discuss/1582207/C%2B%2B-pre-order-traversal-serialization
