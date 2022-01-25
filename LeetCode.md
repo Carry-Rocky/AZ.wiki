@@ -320,6 +320,8 @@ Here are my solutions to some of the questions:
 
 938 Range Sum of BST https://leetcode.com/problems/range-sum-of-bst/discuss/1593521/C-solution
 
+939 Minimum Area Rectangle https://leetcode.com/problems/minimum-area-rectangle/discuss/1717392/C%2B%2B-solution
+
 953 Verifying an Alien Dictionary https://leetcode.com/problems/verifying-an-alien-dictionary/discuss/1642486/C%2B%2B-solution
 
 973 K Closest Points to Origin https://leetcode.com/problems/k-closest-points-to-origin/discuss/1595119/C-solution
