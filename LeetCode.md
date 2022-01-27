@@ -184,7 +184,7 @@ Here are my solutions to some of the questions:
 
 312 Burst Balloons https://leetcode.com/problems/burst-balloons/discuss/1515260/C%2B%2B-solution
 
-314 Binary Tree Vertical Order Traversal https://leetcode.com/problems/binary-tree-vertical-order-traversal/discuss/1593809/C-solution
+314 Binary Tree Vertical Order Traversal https://leetcode.com/problems/binary-tree-vertical-order-traversal/discuss/1722766/C%2B%2B-solution
 
 317 Shortest Distance from All Buildings https://leetcode.com/problems/shortest-distance-from-all-buildings/discuss/1611849/C-solution
 
