@@ -364,6 +364,8 @@ Here are my solutions to some of the questions:
 
 1419 Minimum Number of Frogs Croaking https://leetcode.com/problems/minimum-number-of-frogs-croaking/discuss/1621048/C%2B%2B-solution-with-explanation
 
+1428 Leftmost Column with at Least a One https://leetcode.com/problems/leftmost-column-with-at-least-a-one/discuss/1725243/C%2B%2B-solution
+
 1448 Count Good Nodes in Binary Tree https://leetcode.com/problems/count-good-nodes-in-binary-tree/discuss/1515276/C%2B%2B-solution
 
 1466 Reorder Routes to Make All Paths Lead to the City Zero https://leetcode.com/problems/reorder-routes-to-make-all-paths-lead-to-the-city-zero/discuss/1537739/C%2B%2B-solution-with-explanation
