@@ -338,6 +338,8 @@ Here are my solutions to some of the questions:
 
 1011 Capacity To Ship Packages Within D Days https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/discuss/1722623/C%2B%2B-solution
 
+1014 Best Sightseeing Pair https://leetcode.com/problems/best-sightseeing-pair/discuss/1727861/C%2B%2B-solution
+
 1047 Remove All Adjacent Duplicates In String https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/discuss/1632109/C%2B%2B-solution
 
 1091 Shortest Path in Binary Matrix https://leetcode.com/problems/shortest-path-in-binary-matrix/discuss/1720386/C%2B%2B-solution
