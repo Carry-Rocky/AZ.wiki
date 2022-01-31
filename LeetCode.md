@@ -370,6 +370,8 @@ Here are my solutions to some of the questions:
 
 1344 Angle Between Hands of a Clock https://leetcode.com/problems/angle-between-hands-of-a-clock/discuss/1510028/C%2B%2B-solution
 
+1376 Time Needed to Inform All Employees https://leetcode.com/problems/time-needed-to-inform-all-employees/discuss/1733097/C%2B%2B-solution-with-explanation
+
 1419 Minimum Number of Frogs Croaking https://leetcode.com/problems/minimum-number-of-frogs-croaking/discuss/1621048/C%2B%2B-solution-with-explanation
 
 1428 Leftmost Column with at Least a One https://leetcode.com/problems/leftmost-column-with-at-least-a-one/discuss/1725243/C%2B%2B-solution
