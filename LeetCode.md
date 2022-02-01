@@ -150,6 +150,8 @@ Here are my solutions to some of the questions:
 
 221 Maximal Square https://leetcode.com/problems/maximal-square/discuss/1725440/C%2B%2B-solution
 
+222 Count Complete Tree Nodes https://leetcode.com/problems/count-complete-tree-nodes/discuss/1735887/C%2B%2B-solution
+
 224 Basic Calculator https://leetcode.com/problems/basic-calculator/discuss/1422578/C%2B%2B-straightforward-solution
 
 226 Invert Binary Tree https://leetcode.com/problems/invert-binary-tree/discuss/1622544/C%2B%2B-solution
