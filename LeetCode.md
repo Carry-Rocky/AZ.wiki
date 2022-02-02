@@ -272,7 +272,7 @@ Here are my solutions to some of the questions:
 
 658 Find K Closest Elements https://leetcode.com/problems/find-k-closest-elements/discuss/1473787/C%2B%2B-solution-with-expalantion
 
-670 Maximum Swap https://leetcode.com/problems/maximum-swap/discuss/1603485/C-solution-with-detailed-explanation
+670 Maximum Swap https://leetcode.com/problems/maximum-swap/discuss/1738557/C%2B%2B-solution
 
 680 Valid Palindrome II https://leetcode.com/problems/valid-palindrome-ii/discuss/1738153/C%2B%2B-solution
 
