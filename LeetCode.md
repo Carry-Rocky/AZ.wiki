@@ -260,7 +260,7 @@ Here are my solutions to some of the questions:
 
 540 Single Element in a Sorted Array https://leetcode.com/problems/single-element-in-a-sorted-array/discuss/1546543/C%2B%2B-solution-with-explanation
 
-543 Diameter of Binary Tree https://leetcode.com/problems/diameter-of-binary-tree/discuss/1609008/C-solution
+543 Diameter of Binary Tree https://leetcode.com/problems/diameter-of-binary-tree/discuss/1738473/C%2B%2B-solution
 
 545 Boundary of Binary Tree https://leetcode.com/problems/boundary-of-binary-tree/discuss/1515254/C%2B%2B-solution
 
