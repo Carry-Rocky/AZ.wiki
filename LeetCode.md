@@ -274,7 +274,7 @@ Here are my solutions to some of the questions:
 
 670 Maximum Swap https://leetcode.com/problems/maximum-swap/discuss/1603485/C-solution-with-detailed-explanation
 
-680 Valid Palindrome II https://leetcode.com/problems/valid-palindrome-ii/discuss/1592147/C-solution
+680 Valid Palindrome II https://leetcode.com/problems/valid-palindrome-ii/discuss/1738153/C%2B%2B-solution
 
 692 Top K Frequent Words https://leetcode.com/problems/top-k-frequent-words/discuss/1563652/C%2B%2B-solution
 
