@@ -188,7 +188,7 @@ Here are my solutions to some of the questions:
 
 297 Serialize and Deserialize Binary Tree https://leetcode.com/problems/serialize-and-deserialize-binary-tree/discuss/1582207/C%2B%2B-pre-order-traversal-serialization
 
-301 Remove Invalid Parentheses https://leetcode.com/problems/remove-invalid-parentheses/discuss/1616052/C-solution
+301 Remove Invalid Parentheses https://leetcode.com/problems/remove-invalid-parentheses/discuss/1738242/C%2B%2B-solution
 
 312 Burst Balloons https://leetcode.com/problems/burst-balloons/discuss/1515260/C%2B%2B-solution
 
