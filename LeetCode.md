@@ -326,7 +326,7 @@ Here are my solutions to some of the questions:
 
 937 Reorder Data in Log Files https://leetcode.com/problems/reorder-data-in-log-files/discuss/1660810/C%2B%2B-solution
 
-938 Range Sum of BST https://leetcode.com/problems/range-sum-of-bst/discuss/1593521/C-solution
+938 Range Sum of BST https://leetcode.com/problems/range-sum-of-bst/discuss/1738340/C%2B%2B-solution
 
 939 Minimum Area Rectangle https://leetcode.com/problems/minimum-area-rectangle/discuss/1717392/C%2B%2B-solution
 
