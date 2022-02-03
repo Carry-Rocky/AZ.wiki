@@ -330,6 +330,8 @@ Here are my solutions to some of the questions:
 
 939 Minimum Area Rectangle https://leetcode.com/problems/minimum-area-rectangle/discuss/1717392/C%2B%2B-solution
 
+945 Minimum Increment to Make Array Unique https://leetcode.com/problems/minimum-increment-to-make-array-unique/discuss/1740658/C%2B%2B-solution-with-explanation
+
 953 Verifying an Alien Dictionary https://leetcode.com/problems/verifying-an-alien-dictionary/discuss/1642486/C%2B%2B-solution
 
 963 Minimum Area Rectangle II https://leetcode.com/problems/minimum-area-rectangle-ii/discuss/1717703/C%2B%2B-solution
