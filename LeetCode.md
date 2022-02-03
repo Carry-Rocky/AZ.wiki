@@ -390,7 +390,7 @@ Here are my solutions to some of the questions:
 
 1522 Diameter of N-Ary Tree https://leetcode.com/problems/diameter-of-n-ary-tree/discuss/1517072/C%2B%2B-solution
 
-1570 Dot Product of Two Sparse Vectors https://leetcode.com/problems/dot-product-of-two-sparse-vectors/discuss/1592185/C-solution
+1570 Dot Product of Two Sparse Vectors https://leetcode.com/problems/dot-product-of-two-sparse-vectors/discuss/1740602/C%2B%2B-solution
 
 1576 Replace All ?'s to Avoid Consecutive Repeating Characters https://leetcode.com/problems/replace-all-s-to-avoid-consecutive-repeating-characters/discuss/1254281/C%2B%2B-solution
 
