@@ -190,6 +190,8 @@ Here are my solutions to some of the questions:
 
 301 Remove Invalid Parentheses https://leetcode.com/problems/remove-invalid-parentheses/discuss/1738242/C%2B%2B-solution
 
+310 Minimum Height Trees https://leetcode.com/problems/minimum-height-trees/discuss/1741056/C%2B%2B-solution
+
 312 Burst Balloons https://leetcode.com/problems/burst-balloons/discuss/1515260/C%2B%2B-solution
 
 314 Binary Tree Vertical Order Traversal https://leetcode.com/problems/binary-tree-vertical-order-traversal/discuss/1722766/C%2B%2B-solution
