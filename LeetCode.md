@@ -8,6 +8,8 @@ Here are my solutions to some of the questions:
 
 5 Longest Palindromic Substring https://leetcode.com/problems/longest-palindromic-substring/discuss/1518715/C%2B%2B-solution
 
+8 String to Integer (atoi) https://leetcode.com/problems/string-to-integer-atoi/discuss/1743429/C%2B%2B-solution
+
 21 Merge Two Sorted Lists https://leetcode.com/problems/merge-two-sorted-lists/discuss/1576894/C%2B%2B-solution
 
 22 Generate Parentheses https://leetcode.com/problems/generate-parentheses/discuss/1480309/C%2B%2B-solution
