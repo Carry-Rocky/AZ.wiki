@@ -412,7 +412,7 @@ Here are my solutions to some of the questions:
 
 1648 Sell Diminishing-Valued Colored Balls https://leetcode.com/problems/sell-diminishing-valued-colored-balls/discuss/1677239/C%2B%2B-solution
 
-1650 Lowest Common Ancestor of a Binary Tree III https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree-iii/discuss/1593563/C-solution-with-explanation
+1650 Lowest Common Ancestor of a Binary Tree III https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree-iii/discuss/1745554/C%2B%2B-solution-with-explanation
 
 1703 Minimum Adjacent Swaps for K Consecutive Ones https://leetcode.com/problems/minimum-adjacent-swaps-for-k-consecutive-ones/discuss/1522931/C%2B%2B-solution-with-detailed-explanation
 
