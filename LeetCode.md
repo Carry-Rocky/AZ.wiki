@@ -174,6 +174,8 @@ Here are my solutions to some of the questions:
 
 253 Meeting Rooms II https://leetcode.com/problems/meeting-rooms-ii/discuss/1520466/C%2B%2B-solution-with-explanation
 
+257 Binary Tree Paths https://leetcode.com/problems/binary-tree-paths/discuss/1745510/C%2B%2B-solution
+
 260 Single Number III https://leetcode.com/problems/single-number-iii/discuss/1634875/C%2B%2B-solution
 
 271 Encode and Decode Strings https://leetcode.com/problems/encode-and-decode-strings/discuss/1580581/C%2B%2B-solution
