@@ -178,6 +178,8 @@ Here are my solutions to some of the questions:
 
 260 Single Number III https://leetcode.com/problems/single-number-iii/discuss/1634875/C%2B%2B-solution
 
+266 Palindrome Permutation https://leetcode.com/problems/palindrome-permutation/discuss/1751400/C%2B%2B-solution-with-explanation
+
 271 Encode and Decode Strings https://leetcode.com/problems/encode-and-decode-strings/discuss/1580581/C%2B%2B-solution
 
 273 Integer to English Words https://leetcode.com/problems/integer-to-english-words/discuss/1657437/C%2B%2B-straightforward-solution
