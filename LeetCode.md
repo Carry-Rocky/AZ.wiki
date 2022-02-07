@@ -72,6 +72,8 @@ Here are my solutions to some of the questions:
 
 84 Largest Rectangle in Histogram https://leetcode.com/problems/largest-rectangle-in-histogram/discuss/1518701/C%2B%2B-solution-with-explanation
 
+88 Merge Sorted Array https://leetcode.com/problems/merge-sorted-array/discuss/1751468/C%2B%2B-solution
+
 94 Binary Tree Inorder Traversal https://leetcode.com/problems/binary-tree-inorder-traversal/discuss/1510041/C%2B%2B-solution
 
 95 Unique Binary Search Trees II https://leetcode.com/problems/unique-binary-search-trees-ii/discuss/1567870/C%2B%2B-solution
