@@ -370,6 +370,8 @@ Here are my solutions to some of the questions:
 
 1192 Critical Connections in a Network https://leetcode.com/problems/critical-connections-in-a-network/discuss/1656990/C%2B%2B-solution-with-explanation
 
+1216 Valid Palindrome III https://leetcode.com/problems/valid-palindrome-iii/discuss/1751417/C%2B%2B-solution-with-explanation
+
 1239 Maximum Length of a Concatenated String with Unique Characters https://leetcode.com/problems/maximum-length-of-a-concatenated-string-with-unique-characters/discuss/1520390/C%2B%2B-fast-bit-masking-solution-with-explanation
 
 1249 Minimum Remove to Make Valid Parentheses https://leetcode.com/problems/minimum-remove-to-make-valid-parentheses/discuss/1738407/C%2B%2B-solution
