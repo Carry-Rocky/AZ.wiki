@@ -390,6 +390,8 @@ Here are my solutions to some of the questions:
 
 1376 Time Needed to Inform All Employees https://leetcode.com/problems/time-needed-to-inform-all-employees/discuss/1733097/C%2B%2B-solution-with-explanation
 
+1382 Balance a Binary Search Tree https://leetcode.com/problems/balance-a-binary-search-tree/discuss/1751435/C%2B%2B-solution
+
 1419 Minimum Number of Frogs Croaking https://leetcode.com/problems/minimum-number-of-frogs-croaking/discuss/1621048/C%2B%2B-solution-with-explanation
 
 1428 Leftmost Column with at Least a One https://leetcode.com/problems/leftmost-column-with-at-least-a-one/discuss/1725243/C%2B%2B-solution
