@@ -216,6 +216,8 @@ Here are my solutions to some of the questions:
 
 344 Reverse String https://leetcode.com/problems/reverse-string/discuss/1539114/C%2B%2B-solution
 
+346 Moving Average from Data Stream https://leetcode.com/problems/moving-average-from-data-stream/discuss/1751445/C%2B%2B-solution
+
 347 Top K Frequent Elements https://leetcode.com/problems/top-k-frequent-elements/discuss/1619083/C-solution
 
 348 Design Tic-Tac-Toe https://leetcode.com/problems/design-tic-tac-toe/discuss/1583986/C%2B%2B-solution
