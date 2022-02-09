@@ -290,6 +290,8 @@ Here are my solutions to some of the questions:
 
 582 Kill Process https://leetcode.com/problems/kill-process/discuss/1518695/C%2B%2B-solution
 
+616 Add Bold Tag in String https://leetcode.com/problems/add-bold-tag-in-string/discuss/1756891/C%2B%2B-solution-with-explanation
+
 658 Find K Closest Elements https://leetcode.com/problems/find-k-closest-elements/discuss/1473787/C%2B%2B-solution-with-expalantion
 
 670 Maximum Swap https://leetcode.com/problems/maximum-swap/discuss/1738557/C%2B%2B-solution
