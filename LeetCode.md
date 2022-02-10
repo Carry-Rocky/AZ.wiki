@@ -426,6 +426,8 @@ Here are my solutions to some of the questions:
 
 1578 Minimum Deletion Cost to Avoid Repeating Letters https://leetcode.com/problems/minimum-deletion-cost-to-avoid-repeating-letters/discuss/1253542/C%2B%2B-solution-with-explanation
 
+1597 Build Binary Expression Tree From Infix Expression https://leetcode.com/problems/build-binary-expression-tree-from-infix-expression/discuss/1759729/C%2B%2B-solution-with-explanation
+
 1615 Maximal Network Rank https://leetcode.com/problems/maximal-network-rank/discuss/1520297/C%2B%2B-solution-with-explanation
 
 1628 Design an Expression Tree With Evaluate Function https://leetcode.com/problems/design-an-expression-tree-with-evaluate-function/discuss/1759413/C%2B%2B-solution
