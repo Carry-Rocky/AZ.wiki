@@ -376,6 +376,8 @@ Here are my solutions to some of the questions:
 
 1135 Connecting Cities With Minimum Cost https://leetcode.com/problems/connecting-cities-with-minimum-cost/discuss/1692847/C%2B%2B-solution
 
+1146 Snapshot Array https://leetcode.com/problems/snapshot-array/discuss/1764271/C%2B%2B-solution
+
 1151 Minimum Swaps to Group All 1's Together https://leetcode.com/problems/minimum-swaps-to-group-all-1s-together/discuss/1690808/C%2B%2B-solution
 
 1152 Analyze User Website Visit Pattern https://leetcode.com/problems/analyze-user-website-visit-pattern/discuss/1657699/C%2B%2B-solution
