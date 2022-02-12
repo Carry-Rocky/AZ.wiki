@@ -460,4 +460,6 @@ Here are my solutions to some of the questions:
 
 1937 Maximum Number of Points with Cost https://leetcode.com/problems/maximum-number-of-points-with-cost/discuss/1730055/C%2B%2B-solution
 
+2007 Find Original Array From Doubled Array https://leetcode.com/problems/find-original-array-from-doubled-array/discuss/1764344/C%2B%2B-solution
+
 2104 Sum of Subarray Ranges https://leetcode.com/problems/sum-of-subarray-ranges/discuss/1663402/C%2B%2B-solution
