@@ -466,6 +466,8 @@ Here are my solutions to some of the questions:
 
 2007 Find Original Array From Doubled Array https://leetcode.com/problems/find-original-array-from-doubled-array/discuss/1764344/C%2B%2B-solution
 
+2034 Stock Price Fluctuation https://leetcode.com/problems/stock-price-fluctuation/discuss/1777268/C%2B%2B-solution
+
 2096 Step-By-Step Directions From a Binary Tree Node to Another https://leetcode.com/problems/step-by-step-directions-from-a-binary-tree-node-to-another/discuss/1767290/C%2B%2B-solution-with-explanation
 
 2104 Sum of Subarray Ranges https://leetcode.com/problems/sum-of-subarray-ranges/discuss/1663402/C%2B%2B-solution
