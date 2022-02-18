@@ -328,6 +328,8 @@ Here are my solutions to some of the questions:
 
 791 Custom Sort String https://leetcode.com/problems/custom-sort-string/discuss/1649480/C%2B%2B-solution-with-explanation
 
+792 Number of Matching Subsequences https://leetcode.com/problems/number-of-matching-subsequences/discuss/1779888/C%2B%2B-112ms-solution-using-string%3A%3Aiterator
+
 796 Rotate String https://leetcode.com/problems/rotate-string/discuss/1540737/C%2B%2B-solution-with-explanation
 
 827 Making A Large Island https://leetcode.com/problems/making-a-large-island/discuss/1598222/c-solution
