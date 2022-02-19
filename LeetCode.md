@@ -126,6 +126,8 @@ Here are my solutions to some of the questions:
 
 146 LRU Cache https://leetcode.com/problems/lru-cache/discuss/1509943/C%2B%2B-solution
 
+150 Evaluate Reverse Polish Notation https://leetcode.com/problems/evaluate-reverse-polish-notation/discuss/1781829/C%2B%2B-solution
+
 151 Reverse Words in a String https://leetcode.com/problems/reverse-words-in-a-string/discuss/1539187/C%2B%2B-solution-with-explanation
 
 152 Maximum Product Subarray https://leetcode.com/problems/maximum-product-subarray/discuss/1653889/C%2B%2B-solution
