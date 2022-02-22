@@ -12,6 +12,8 @@ Here are my solutions to some of the questions:
 
 15 3Sum https://leetcode.com/problems/3sum/discuss/1788303/C%2B%2B-solution
 
+16 3Sum Closest https://leetcode.com/problems/3sum-closest/discuss/1790418/C%2B%2B-solution
+
 21 Merge Two Sorted Lists https://leetcode.com/problems/merge-two-sorted-lists/discuss/1576894/C%2B%2B-solution
 
 22 Generate Parentheses https://leetcode.com/problems/generate-parentheses/discuss/1480309/C%2B%2B-solution
