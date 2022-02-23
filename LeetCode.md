@@ -483,3 +483,5 @@ Here are my solutions to some of the questions:
 2104 Sum of Subarray Ranges https://leetcode.com/problems/sum-of-subarray-ranges/discuss/1663402/C%2B%2B-solution
 
 2128 Remove All Ones With Row and Column Flips https://leetcode.com/problems/remove-all-ones-with-row-and-column-flips/discuss/1774307/C%2B%2B-solution-with-explanation
+
+2130 Maximum Twin Sum of a Linked List https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/discuss/1792761/C%2B%2B-solution
