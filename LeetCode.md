@@ -376,6 +376,8 @@ Here are my solutions to some of the questions:
 
 987 Vertical Order Traversal of a Binary Tree https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/discuss/1701255/C%2B%2B-solution-with-unordered_map-multiset-and-pair
 
+994 Rotting Oranges https://leetcode.com/problems/rotting-oranges/discuss/1792784/C%2B%2B-solution
+
 1004 Max Consecutive Ones III https://leetcode.com/problems/max-consecutive-ones-iii/discuss/1654030/C%2B%2B-solution
 
 1011 Capacity To Ship Packages Within D Days https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/discuss/1722623/C%2B%2B-solution
