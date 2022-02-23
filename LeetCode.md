@@ -372,7 +372,7 @@ Here are my solutions to some of the questions:
 
 963 Minimum Area Rectangle II https://leetcode.com/problems/minimum-area-rectangle-ii/discuss/1717703/C%2B%2B-solution
 
-973 K Closest Points to Origin https://leetcode.com/problems/k-closest-points-to-origin/discuss/1595119/C-solution
+973 K Closest Points to Origin https://leetcode.com/problems/k-closest-points-to-origin/discuss/1792829/C%2B%2B-solution
 
 987 Vertical Order Traversal of a Binary Tree https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/discuss/1701255/C%2B%2B-solution-with-unordered_map-multiset-and-pair
 
