@@ -148,7 +148,7 @@ Here are my solutions to some of the questions:
 
 198 House Robber https://leetcode.com/problems/house-robber/discuss/1517180/C%2B%2B-solution-with-explanation
 
-199 Binary Tree Right Side View https://leetcode.com/problems/binary-tree-right-side-view/discuss/1602275/C-simple-solution
+199 Binary Tree Right Side View https://leetcode.com/problems/binary-tree-right-side-view/discuss/1795439/C%2B%2B-solution
 
 200 Number of Islands https://leetcode.com/problems/number-of-islands/discuss/1530902/C%2B%2B-solution
 
