@@ -282,6 +282,8 @@ Here are my solutions to some of the questions:
 
 498 Diagonal Traverse https://leetcode.com/problems/diagonal-traverse/discuss/1644184/C%2B%2B-straightforward-solution
 
+503 Next Greater Element II https://leetcode.com/problems/next-greater-element-ii/discuss/1797916/C%2B%2B-solution
+
 509 Fibonacci Number https://leetcode.com/problems/fibonacci-number/discuss/1517079/C%2B%2B-solution
 
 515 Find Largest Value in Each Tree Row https://leetcode.com/problems/find-largest-value-in-each-tree-row/discuss/1756842/C%2B%2B-solution
