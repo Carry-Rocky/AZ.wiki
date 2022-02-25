@@ -138,6 +138,8 @@ Here are my solutions to some of the questions:
 
 155 Min Stack https://leetcode.com/problems/min-stack/discuss/1529160/C%2B%2B-solution
 
+157 Read N Characters Given Read4 https://leetcode.com/problems/read-n-characters-given-read4/discuss/1797756/C%2B%2B-solution
+
 162 Find Peak Element https://leetcode.com/problems/find-peak-element/discuss/1640551/C%2B%2B-solution-with-explanation
 
 168 Excel Sheet Column Title https://leetcode.com/problems/excel-sheet-column-title/discuss/1467298/C%2B%2B-solution-with-explanation
