@@ -248,6 +248,8 @@ Here are my solutions to some of the questions:
 
 394 Decode String https://leetcode.com/problems/decode-string/discuss/1454939/Easy-to-understand-C%2B%2B-solution
 
+398 Random Pick Index https://leetcode.com/problems/random-pick-index/discuss/1797578/C%2B%2B-solution
+
 408 Valid Word Abbreviation https://leetcode.com/problems/valid-word-abbreviation/discuss/1698396/C%2B%2B-solution
 
 415 Add Strings https://leetcode.com/problems/add-strings/discuss/1745578/C%2B%2B-solution
