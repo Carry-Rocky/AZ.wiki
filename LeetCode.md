@@ -238,6 +238,8 @@ Here are my solutions to some of the questions:
 
 348 Design Tic-Tac-Toe https://leetcode.com/problems/design-tic-tac-toe/discuss/1583986/C%2B%2B-solution
 
+359 Logger Rate Limiter https://leetcode.com/problems/logger-rate-limiter/discuss/1799850/C%2B%2B-solution
+
 366 Find Leaves of Binary Tree https://leetcode.com/problems/find-leaves-of-binary-tree/discuss/1761939/C%2B%2B-solution
 
 370 Range Addition https://leetcode.com/problems/range-addition/discuss/1679365/C%2B%2B-solution-with-explanation
