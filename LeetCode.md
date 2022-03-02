@@ -360,6 +360,8 @@ Here are my solutions to some of the questions:
 
 836 Rectangle Overlap https://leetcode.com/problems/rectangle-overlap/discuss/1537446/C%2B%2B-solution
 
+843 Guess the Word https://leetcode.com/problems/guess-the-word/discuss/1811483/C%2B%2B-solution
+
 907 Sum of Subarray Minimums https://leetcode.com/problems/sum-of-subarray-minimums/discuss/1655673/C%2B%2B-solution
 
 912 Sort an Array https://leetcode.com/problems/sort-an-array/discuss/1344485/C%2B%2B-A-comparison-between-different-sorting-implementations
