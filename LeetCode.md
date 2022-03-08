@@ -348,6 +348,8 @@ Here are my solutions to some of the questions:
 
 769 Max Chunks To Make Sorted https://leetcode.com/problems/max-chunks-to-make-sorted/discuss/1518724/C%2B%2B-solution-with-explanation
 
+777 Swap Adjacent in LR String https://leetcode.com/problems/swap-adjacent-in-lr-string/discuss/1829706/C%2B%2B-solution
+
 779 K-th Symbol in Grammar https://leetcode.com/problems/k-th-symbol-in-grammar/discuss/1517185/C%2B%2B-solution-with-explanation
 
 791 Custom Sort String https://leetcode.com/problems/custom-sort-string/discuss/1649480/C%2B%2B-solution-with-explanation
