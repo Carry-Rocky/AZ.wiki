@@ -396,6 +396,8 @@ Here are my solutions to some of the questions:
 
 973 K Closest Points to Origin https://leetcode.com/problems/k-closest-points-to-origin/discuss/1792829/C%2B%2B-solution
 
+986 Interval List Intersections https://leetcode.com/problems/interval-list-intersections/discuss/1832636/C%2B%2B-solution
+
 987 Vertical Order Traversal of a Binary Tree https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/discuss/1701255/C%2B%2B-solution-with-unordered_map-multiset-and-pair
 
 994 Rotting Oranges https://leetcode.com/problems/rotting-oranges/discuss/1792784/C%2B%2B-solution
