@@ -310,6 +310,8 @@ Here are my solutions to some of the questions:
 
 545 Boundary of Binary Tree https://leetcode.com/problems/boundary-of-binary-tree/discuss/1515254/C%2B%2B-solution
 
+552 Student Attendance Record II https://leetcode.com/problems/student-attendance-record-ii/discuss/1835780/C%2B%2B-solution-with-explanation
+
 560 Subarray Sum Equals K https://leetcode.com/problems/subarray-sum-equals-k/discuss/1556059/C%2B%2B-solution
 
 564 Find the Closest Palindrome https://leetcode.com/problems/find-the-closest-palindrome/discuss/1477308/C%2B%2B-solution-with-explanation
