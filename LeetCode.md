@@ -502,6 +502,8 @@ Here are my solutions to some of the questions:
 
 1822 Sign of the Product of an Array https://leetcode.com/problems/sign-of-the-product-of-an-array/discuss/1546497/C%2B%2B-solution
 
+1834 Single-Threaded CPU https://leetcode.com/problems/single-threaded-cpu/discuss/1838969/C%2B%2B-solution-with-explanation
+
 1891 Cutting Ribbons https://leetcode.com/problems/cutting-ribbons/discuss/1749136/C%2B%2B-solution-with-explanation
 
 1937 Maximum Number of Points with Cost https://leetcode.com/problems/maximum-number-of-points-with-cost/discuss/1730055/C%2B%2B-solution
