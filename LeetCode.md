@@ -188,6 +188,8 @@ Here are my solutions to some of the questions:
 
 240 Search a 2D Matrix II https://leetcode.com/problems/search-a-2d-matrix-ii/discuss/1542587/C%2B%2B-solution-with-explanation
 
+246 Strobogrammatic Number https://leetcode.com/problems/strobogrammatic-number/discuss/1841295/C%2B%2B-solution
+
 249 Group Shifted Strings https://leetcode.com/problems/group-shifted-strings/discuss/1611927/C-solution
 
 253 Meeting Rooms II https://leetcode.com/problems/meeting-rooms-ii/discuss/1520466/C%2B%2B-solution-with-explanation
