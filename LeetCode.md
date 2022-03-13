@@ -266,6 +266,8 @@ Here are my solutions to some of the questions:
 
 415 Add Strings https://leetcode.com/problems/add-strings/discuss/1745578/C%2B%2B-solution
 
+418 Sentence Screen Fitting https://leetcode.com/problems/sentence-screen-fitting/discuss/1843941/C%2B%2B-solution
+
 419 Battleships in a Board https://leetcode.com/problems/battleships-in-a-board/discuss/1510034/C%2B%2B-solution
 
 426 Convert Binary Search Tree to Sorted Doubly Linked List https://leetcode.com/problems/convert-binary-search-tree-to-sorted-doubly-linked-list/discuss/1515270/C%2B%2B-solution
