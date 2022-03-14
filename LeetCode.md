@@ -14,6 +14,8 @@ Here are my solutions to some of the questions:
 
 16 3Sum Closest https://leetcode.com/problems/3sum-closest/discuss/1790418/C%2B%2B-solution
 
+17 Letter Combinations of a Phone Number https://leetcode.com/problems/letter-combinations-of-a-phone-number/discuss/1847674/C%2B%2B-solution
+
 21 Merge Two Sorted Lists https://leetcode.com/problems/merge-two-sorted-lists/discuss/1576894/C%2B%2B-solution
 
 22 Generate Parentheses https://leetcode.com/problems/generate-parentheses/discuss/1480309/C%2B%2B-solution
