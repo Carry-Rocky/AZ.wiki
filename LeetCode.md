@@ -10,6 +10,8 @@ Here are my solutions to some of the questions:
 
 8 String to Integer (atoi) https://leetcode.com/problems/string-to-integer-atoi/discuss/1743429/C%2B%2B-solution
 
+12 Integer to Roman https://leetcode.com/problems/integer-to-roman/discuss/1403877/c-straightforward-solution
+
 15 3Sum https://leetcode.com/problems/3sum/discuss/1788303/C%2B%2B-solution
 
 16 3Sum Closest https://leetcode.com/problems/3sum-closest/discuss/1790418/C%2B%2B-solution
