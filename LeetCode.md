@@ -462,6 +462,8 @@ Here are my solutions to some of the questions:
 
 1419 Minimum Number of Frogs Croaking https://leetcode.com/problems/minimum-number-of-frogs-croaking/discuss/1621048/C%2B%2B-solution-with-explanation
 
+1423 Maximum Points You Can Obtain from Cards https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/discuss/1853231/C%2B%2B-solution-with-explanation
+
 1428 Leftmost Column with at Least a One https://leetcode.com/problems/leftmost-column-with-at-least-a-one/discuss/1725243/C%2B%2B-solution
 
 1448 Count Good Nodes in Binary Tree https://leetcode.com/problems/count-good-nodes-in-binary-tree/discuss/1515276/C%2B%2B-solution
