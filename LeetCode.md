@@ -378,6 +378,8 @@ Here are my solutions to some of the questions:
 
 843 Guess the Word https://leetcode.com/problems/guess-the-word/discuss/1811483/C%2B%2B-solution
 
+863 All Nodes Distance K in Binary Tree https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/discuss/1856535/C%2B%2B-solution-using-stack-with-explanation
+
 907 Sum of Subarray Minimums https://leetcode.com/problems/sum-of-subarray-minimums/discuss/1655673/C%2B%2B-solution
 
 912 Sort an Array https://leetcode.com/problems/sort-an-array/discuss/1344485/C%2B%2B-A-comparison-between-different-sorting-implementations
