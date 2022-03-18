@@ -516,6 +516,8 @@ Here are my solutions to some of the questions:
 
 1834 Single-Threaded CPU https://leetcode.com/problems/single-threaded-cpu/discuss/1838969/C%2B%2B-solution-with-explanation
 
+1868 Product of Two Run-Length Encoded Arrays https://leetcode.com/problems/product-of-two-run-length-encoded-arrays/discuss/1859338/C%2B%2B-solution-with-explanation
+
 1891 Cutting Ribbons https://leetcode.com/problems/cutting-ribbons/discuss/1749136/C%2B%2B-solution-with-explanation
 
 1937 Maximum Number of Points with Cost https://leetcode.com/problems/maximum-number-of-points-with-cost/discuss/1730055/C%2B%2B-solution
