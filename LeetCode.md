@@ -130,6 +130,8 @@ Here are my solutions to some of the questions:
 
 138 Copy List with Random Pointer https://leetcode.com/problems/copy-list-with-random-pointer/discuss/1515273/C%2B%2B-solution
 
+139 Word Break https://leetcode.com/problems/word-break/discuss/1861936/C%2B%2B-solution-with-explanation
+
 140 Word Break II https://leetcode.com/problems/word-break-ii/discuss/1615393/C-straightforward-solution
 
 146 LRU Cache https://leetcode.com/problems/lru-cache/discuss/1509943/C%2B%2B-solution
