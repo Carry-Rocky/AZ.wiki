@@ -362,6 +362,8 @@ Here are my solutions to some of the questions:
 
 777 Swap Adjacent in LR String https://leetcode.com/problems/swap-adjacent-in-lr-string/discuss/1829706/C%2B%2B-solution
 
+778 Swim in Rising Water https://leetcode.com/problems/swim-in-rising-water/discuss/1865351/C%2B%2B-solution
+
 779 K-th Symbol in Grammar https://leetcode.com/problems/k-th-symbol-in-grammar/discuss/1517185/C%2B%2B-solution-with-explanation
 
 791 Custom Sort String https://leetcode.com/problems/custom-sort-string/discuss/1649480/C%2B%2B-solution-with-explanation
