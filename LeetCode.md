@@ -206,6 +206,8 @@ Here are my solutions to some of the questions:
 
 266 Palindrome Permutation https://leetcode.com/problems/palindrome-permutation/discuss/1751400/C%2B%2B-solution-with-explanation
 
+270 Closest Binary Search Tree Value https://leetcode.com/problems/closest-binary-search-tree-value/discuss/1874979/C%2B%2B-solution
+
 271 Encode and Decode Strings https://leetcode.com/problems/encode-and-decode-strings/discuss/1580581/C%2B%2B-solution
 
 273 Integer to English Words https://leetcode.com/problems/integer-to-english-words/discuss/1657437/C%2B%2B-straightforward-solution
