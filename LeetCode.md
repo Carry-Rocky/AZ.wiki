@@ -314,6 +314,8 @@ Here are my solutions to some of the questions:
 
 531 Lonely Pixel I https://leetcode.com/problems/lonely-pixel-i/discuss/1518711/C%2B%2B-solution-with-explanation
 
+536 Construct Binary Tree from String https://leetcode.com/problems/construct-binary-tree-from-string/discuss/1877940/C%2B%2B-solution-with-explanation
+
 539 Minimum Time Difference https://leetcode.com/problems/minimum-time-difference/discuss/1824276/C%2B%2B-solution
 
 540 Single Element in a Sorted Array https://leetcode.com/problems/single-element-in-a-sorted-array/discuss/1546543/C%2B%2B-solution-with-explanation
