@@ -494,6 +494,8 @@ Here are my solutions to some of the questions:
 
 1539 Kth Missing Positive Number https://leetcode.com/problems/kth-missing-positive-number/discuss/1754508/C%2B%2B-solution
 
+1567 Maximum Length of Subarray With Positive Product https://leetcode.com/problems/maximum-length-of-subarray-with-positive-product/discuss/1881376/C%2B%2B-with-detailed-explanation
+
 1570 Dot Product of Two Sparse Vectors https://leetcode.com/problems/dot-product-of-two-sparse-vectors/discuss/1740602/C%2B%2B-solution
 
 1576 Replace All ?'s to Avoid Consecutive Repeating Characters https://leetcode.com/problems/replace-all-s-to-avoid-consecutive-repeating-characters/discuss/1254281/C%2B%2B-solution
