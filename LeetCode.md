@@ -266,6 +266,8 @@ Here are my solutions to some of the questions:
 
 386 Lexicographical Numbers https://leetcode.com/problems/lexicographical-numbers/discuss/1504174/C%2B%2B-solution-with-explanation
 
+387 First Unique Character in a String https://leetcode.com/problems/first-unique-character-in-a-string/discuss/1883813/C%2B%2B-solution
+
 394 Decode String https://leetcode.com/problems/decode-string/discuss/1454939/Easy-to-understand-C%2B%2B-solution
 
 398 Random Pick Index https://leetcode.com/problems/random-pick-index/discuss/1797578/C%2B%2B-solution
