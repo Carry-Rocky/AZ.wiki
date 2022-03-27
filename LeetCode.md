@@ -430,6 +430,8 @@ Here are my solutions to some of the questions:
 
 1004 Max Consecutive Ones III https://leetcode.com/problems/max-consecutive-ones-iii/discuss/1654030/C%2B%2B-solution
 
+1010 Pairs of Songs With Total Durations Divisible by 60 https://leetcode.com/problems/pairs-of-songs-with-total-durations-divisible-by-60/discuss/1889585/C%2B%2B-solution-with-explanation
+
 1011 Capacity To Ship Packages Within D Days https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/discuss/1722623/C%2B%2B-solution
 
 1014 Best Sightseeing Pair https://leetcode.com/problems/best-sightseeing-pair/discuss/1727861/C%2B%2B-solution
