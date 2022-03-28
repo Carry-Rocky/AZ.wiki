@@ -498,6 +498,8 @@ Here are my solutions to some of the questions:
 
 1539 Kth Missing Positive Number https://leetcode.com/problems/kth-missing-positive-number/discuss/1754508/C%2B%2B-solution
 
+1554 Strings Differ by One Character https://leetcode.com/problems/strings-differ-by-one-character/discuss/1890471/C%2B%2B-solution
+
 1567 Maximum Length of Subarray With Positive Product https://leetcode.com/problems/maximum-length-of-subarray-with-positive-product/discuss/1881376/C%2B%2B-with-detailed-explanation
 
 1570 Dot Product of Two Sparse Vectors https://leetcode.com/problems/dot-product-of-two-sparse-vectors/discuss/1740602/C%2B%2B-solution
