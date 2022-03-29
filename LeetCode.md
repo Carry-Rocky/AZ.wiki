@@ -338,6 +338,8 @@ Here are my solutions to some of the questions:
 
 647 Palindromic Substrings https://leetcode.com/problems/palindromic-substrings/discuss/1868947/C%2B%2B-solution
 
+652 Find Duplicate Subtrees https://leetcode.com/problems/find-duplicate-subtrees/discuss/1893324/C%2B%2B-solution
+
 658 Find K Closest Elements https://leetcode.com/problems/find-k-closest-elements/discuss/1473787/C%2B%2B-solution-with-expalantion
 
 670 Maximum Swap https://leetcode.com/problems/maximum-swap/discuss/1738557/C%2B%2B-solution
