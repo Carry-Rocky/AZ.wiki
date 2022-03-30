@@ -362,6 +362,8 @@ Here are my solutions to some of the questions:
 
 732 My Calendar III https://leetcode.com/problems/my-calendar-iii/discuss/1808365/C%2B%2B-solution
 
+735 Asteroid Collision https://leetcode.com/problems/asteroid-collision/discuss/1895848/C%2B%2B-solution-with-explanation
+
 766 Toeplitz Matrix https://leetcode.com/problems/toeplitz-matrix/discuss/1645739/C%2B%2B-solution
 
 767 Reorganize String https://leetcode.com/problems/reorganize-string/discuss/1538940/C%2B%2B-solution
