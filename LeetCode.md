@@ -466,6 +466,8 @@ Here are my solutions to some of the questions:
 
 1268 Search Suggestions System https://leetcode.com/problems/search-suggestions-system/discuss/1661473/C%2B%2B-solution-with-Trie
 
+1275 Find Winner on a Tic Tac Toe Game https://leetcode.com/problems/find-winner-on-a-tic-tac-toe-game/discuss/1418764/c-solution
+
 1282 Group the People Given the Group Size They Belong To https://leetcode.com/problems/group-the-people-given-the-group-size-they-belong-to/discuss/1665496/C%2B%2B-solution-with-explanation
 
 1284 Minimum Number of Flips to Convert Binary Matrix to Zero Matrix https://leetcode.com/problems/minimum-number-of-flips-to-convert-binary-matrix-to-zero-matrix/discuss/1820597/C%2B%2B-solution
