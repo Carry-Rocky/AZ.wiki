@@ -444,6 +444,8 @@ Here are my solutions to some of the questions:
 
 1048 Longest String Chain https://leetcode.com/problems/longest-string-chain/discuss/1817959/C%2B%2B-solution
 
+1060 Missing Element in Sorted Array https://leetcode.com/problems/missing-element-in-sorted-array/discuss/1902295/C%2B%2B-binary-search-solution
+
 1091 Shortest Path in Binary Matrix https://leetcode.com/problems/shortest-path-in-binary-matrix/discuss/1720386/C%2B%2B-solution
 
 1135 Connecting Cities With Minimum Cost https://leetcode.com/problems/connecting-cities-with-minimum-cost/discuss/1692847/C%2B%2B-solution
