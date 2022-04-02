@@ -78,6 +78,8 @@ Here are my solutions to some of the questions:
 
 77 Combinations https://leetcode.com/problems/combinations/discuss/1515269/C%2B%2B-solution
 
+78 Subsets https://leetcode.com/problems/subsets/discuss/1905700/C%2B%2B-solution
+
 79 Word Search https://leetcode.com/problems/word-search/discuss/1575121/C%2B%2B-solution
 
 84 Largest Rectangle in Histogram https://leetcode.com/problems/largest-rectangle-in-histogram/discuss/1518701/C%2B%2B-solution-with-explanation
