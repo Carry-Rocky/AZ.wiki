@@ -232,6 +232,8 @@ Here are my solutions to some of the questions:
 
 310 Minimum Height Trees https://leetcode.com/problems/minimum-height-trees/discuss/1741056/C%2B%2B-solution
 
+311 Sparse Matrix Multiplication https://leetcode.com/problems/sparse-matrix-multiplication/discuss/1911289/C%2B%2B-unordered_map-solution
+
 312 Burst Balloons https://leetcode.com/problems/burst-balloons/discuss/1515260/C%2B%2B-solution
 
 314 Binary Tree Vertical Order Traversal https://leetcode.com/problems/binary-tree-vertical-order-traversal/discuss/1722766/C%2B%2B-solution
