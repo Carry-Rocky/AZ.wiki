@@ -300,6 +300,8 @@ Here are my solutions to some of the questions:
 
 462 Minimum Moves to Equal Array Elements II https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/discuss/1529147/C%2B%2B-solution
 
+468 Validate IP Address https://leetcode.com/problems/validate-ip-address/discuss/1912330/C%2B%2B-straight-forward-solution
+
 471 Encode String with Shortest Length https://leetcode.com/problems/encode-string-with-shortest-length/discuss/1466329/Fast-C%2B%2B-solution-with-explanation
 
 472 Concatenated Words https://leetcode.com/problems/concatenated-words/discuss/1684185/C%2B%2B-trie-solution-with-explanation
