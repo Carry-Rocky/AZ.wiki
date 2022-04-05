@@ -86,6 +86,8 @@ Here are my solutions to some of the questions:
 
 88 Merge Sorted Array https://leetcode.com/problems/merge-sorted-array/discuss/1751468/C%2B%2B-solution
 
+93 Restore IP Addresses https://leetcode.com/problems/restore-ip-addresses/discuss/1915445/C%2B%2B-straightforward-solution
+
 94 Binary Tree Inorder Traversal https://leetcode.com/problems/binary-tree-inorder-traversal/discuss/1510041/C%2B%2B-solution
 
 95 Unique Binary Search Trees II https://leetcode.com/problems/unique-binary-search-trees-ii/discuss/1567870/C%2B%2B-solution
