@@ -360,7 +360,7 @@ Here are my solutions to some of the questions:
 
 700 Search in a Binary Search Tree https://leetcode.com/problems/search-in-a-binary-search-tree/discuss/1542693/C%2B%2B-solution
 
-706 Design HashMap https://leetcode.com/problems/design-hashmap/discuss/1275920/C%2B%2B-AVL-tree
+706 Design HashMap https://leetcode.com/problems/design-hashmap/discuss/1918755/C%2B%2B-solution-with-explanation
 
 708 Insert into a Sorted Circular Linked List https://leetcode.com/problems/insert-into-a-sorted-circular-linked-list/discuss/1488607/C%2B%2B-solution
 
