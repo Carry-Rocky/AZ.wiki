@@ -456,6 +456,8 @@ Here are my solutions to some of the questions:
 
 1091 Shortest Path in Binary Matrix https://leetcode.com/problems/shortest-path-in-binary-matrix/discuss/1720386/C%2B%2B-solution
 
+1096 Brace Expansion II https://leetcode.com/problems/brace-expansion-ii/discuss/1921860/C%2B%2B-solution-with-explanation
+
 1135 Connecting Cities With Minimum Cost https://leetcode.com/problems/connecting-cities-with-minimum-cost/discuss/1692847/C%2B%2B-solution
 
 1146 Snapshot Array https://leetcode.com/problems/snapshot-array/discuss/1764271/C%2B%2B-solution
