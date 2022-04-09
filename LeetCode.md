@@ -496,6 +496,8 @@ Here are my solutions to some of the questions:
 
 1382 Balance a Binary Search Tree https://leetcode.com/problems/balance-a-binary-search-tree/discuss/1751435/C%2B%2B-solution
 
+1405 Longest Happy String https://leetcode.com/problems/longest-happy-string/discuss/1927725/C%2B%2B-solution-with-explanation
+
 1419 Minimum Number of Frogs Croaking https://leetcode.com/problems/minimum-number-of-frogs-croaking/discuss/1621048/C%2B%2B-solution-with-explanation
 
 1423 Maximum Points You Can Obtain from Cards https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/discuss/1853231/C%2B%2B-solution-with-explanation
