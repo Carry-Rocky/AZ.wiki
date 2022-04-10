@@ -496,6 +496,8 @@ Here are my solutions to some of the questions:
 
 1382 Balance a Binary Search Tree https://leetcode.com/problems/balance-a-binary-search-tree/discuss/1751435/C%2B%2B-solution
 
+1386 Cinema Seat Allocation https://leetcode.com/problems/cinema-seat-allocation/discuss/1931551/C%2B%2B-bitset-solution-with-explanation
+
 1405 Longest Happy String https://leetcode.com/problems/longest-happy-string/discuss/1927725/C%2B%2B-solution-with-explanation
 
 1419 Minimum Number of Frogs Croaking https://leetcode.com/problems/minimum-number-of-frogs-croaking/discuss/1621048/C%2B%2B-solution-with-explanation
