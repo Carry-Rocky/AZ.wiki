@@ -224,6 +224,8 @@ Here are my solutions to some of the questions:
 
 282 Expression Add Operators https://leetcode.com/problems/expression-add-operators/discuss/1711598/C%2B%2B-solution
 
+285 Inorder Successor in BST https://leetcode.com/problems/inorder-successor-in-bst/discuss/1937820/C%2B%2B-solution
+
 286 Walls and Gates https://leetcode.com/problems/walls-and-gates/discuss/1754105/C%2B%2B-solution
 
 295 Find Median from Data Stream https://leetcode.com/problems/find-median-from-data-stream/discuss/1473941/C%2B%2B-solution-with-detailed-explanation
