@@ -550,6 +550,8 @@ Here are my solutions to some of the questions:
 
 1650 Lowest Common Ancestor of a Binary Tree III https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree-iii/discuss/1745554/C%2B%2B-solution-with-explanation
 
+1653 Minimum Deletions to Make String Balanced https://leetcode.com/problems/minimum-deletions-to-make-string-balanced/discuss/1941377/C%2B%2B-solution
+
 1703 Minimum Adjacent Swaps for K Consecutive Ones https://leetcode.com/problems/minimum-adjacent-swaps-for-k-consecutive-ones/discuss/1522931/C%2B%2B-solution-with-detailed-explanation
 
 1710 Maximum Units on a Truck https://leetcode.com/problems/maximum-units-on-a-truck/discuss/1667831/C%2B%2B-solution
