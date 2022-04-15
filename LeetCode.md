@@ -262,6 +262,8 @@ Here are my solutions to some of the questions:
 
 359 Logger Rate Limiter https://leetcode.com/problems/logger-rate-limiter/discuss/1799850/C%2B%2B-solution
 
+362 Design Hit Counter https://leetcode.com/problems/design-hit-counter/discuss/1948380/C%2B%2B-solution
+
 366 Find Leaves of Binary Tree https://leetcode.com/problems/find-leaves-of-binary-tree/discuss/1761939/C%2B%2B-solution
 
 370 Range Addition https://leetcode.com/problems/range-addition/discuss/1679365/C%2B%2B-solution-with-explanation
