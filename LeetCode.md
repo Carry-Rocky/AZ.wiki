@@ -484,6 +484,8 @@ Here are my solutions to some of the questions:
 
 1239 Maximum Length of a Concatenated String with Unique Characters https://leetcode.com/problems/maximum-length-of-a-concatenated-string-with-unique-characters/discuss/1520390/C%2B%2B-fast-bit-masking-solution-with-explanation
 
+1248 Count Number of Nice Subarrays https://leetcode.com/problems/count-number-of-nice-subarrays/discuss/1955639/C%2B%2B-solution
+
 1249 Minimum Remove to Make Valid Parentheses https://leetcode.com/problems/minimum-remove-to-make-valid-parentheses/discuss/1738407/C%2B%2B-solution
 
 1268 Search Suggestions System https://leetcode.com/problems/search-suggestions-system/discuss/1661473/C%2B%2B-solution-with-Trie
