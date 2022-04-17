@@ -322,6 +322,8 @@ Here are my solutions to some of the questions:
 
 509 Fibonacci Number https://leetcode.com/problems/fibonacci-number/discuss/1517079/C%2B%2B-solution
 
+510 Inorder Successor in BST II https://leetcode.com/problems/inorder-successor-in-bst-ii/discuss/1955266/C%2B%2B-solution
+
 515 Find Largest Value in Each Tree Row https://leetcode.com/problems/find-largest-value-in-each-tree-row/discuss/1756842/C%2B%2B-solution
 
 523 Continuous Subarray Sum https://leetcode.com/problems/continuous-subarray-sum/discuss/1617566/C-solution-with-explanation
