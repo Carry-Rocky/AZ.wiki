@@ -246,6 +246,8 @@ Here are my solutions to some of the questions:
 
 322 Coin Change https://leetcode.com/problems/coin-change/discuss/1515266/C%2B%2B-solution
 
+325 Maximum Size Subarray Sum Equals k https://leetcode.com/problems/maximum-size-subarray-sum-equals-k/discuss/1959067/C%2B%2B-solution
+
 329 Longest Increasing Path in a Matrix https://leetcode.com/problems/longest-increasing-path-in-a-matrix/discuss/1826676/C%2B%2B-solution
 
 333 Largest BST Subtree https://leetcode.com/problems/largest-bst-subtree/discuss/1496596/C%2B%2B-solution-with-explanation
