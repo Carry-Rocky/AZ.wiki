@@ -352,6 +352,8 @@ Here are my solutions to some of the questions:
 
 582 Kill Process https://leetcode.com/problems/kill-process/discuss/1518695/C%2B%2B-solution
 
+609 Find Duplicate File in System https://leetcode.com/problems/find-duplicate-file-in-system/discuss/1965146/C%2B%2B-straightforward-solution
+
 616 Add Bold Tag in String https://leetcode.com/problems/add-bold-tag-in-string/discuss/1756891/C%2B%2B-solution-with-explanation
 
 647 Palindromic Substrings https://leetcode.com/problems/palindromic-substrings/discuss/1868947/C%2B%2B-solution
