@@ -494,6 +494,8 @@ Here are my solutions to some of the questions:
 
 1249 Minimum Remove to Make Valid Parentheses https://leetcode.com/problems/minimum-remove-to-make-valid-parentheses/discuss/1738407/C%2B%2B-solution
 
+1267 Count Servers that Communicate https://leetcode.com/problems/count-servers-that-communicate/discuss/1968568/C%2B%2B-straightforward-solution
+
 1268 Search Suggestions System https://leetcode.com/problems/search-suggestions-system/discuss/1661473/C%2B%2B-solution-with-Trie
 
 1275 Find Winner on a Tic Tac Toe Game https://leetcode.com/problems/find-winner-on-a-tic-tac-toe-game/discuss/1418764/c-solution
