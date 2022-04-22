@@ -346,6 +346,8 @@ Here are my solutions to some of the questions:
 
 552 Student Attendance Record II https://leetcode.com/problems/student-attendance-record-ii/discuss/1835780/C%2B%2B-solution-with-explanation
 
+556 Next Greater Element III https://leetcode.com/problems/next-greater-element-iii/discuss/1971287/C%2B%2B-straightforward-solution
+
 560 Subarray Sum Equals K https://leetcode.com/problems/subarray-sum-equals-k/discuss/1556059/C%2B%2B-solution
 
 564 Find the Closest Palindrome https://leetcode.com/problems/find-the-closest-palindrome/discuss/1477308/C%2B%2B-solution-with-explanation
