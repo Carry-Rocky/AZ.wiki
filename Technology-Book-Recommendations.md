@@ -9,3 +9,5 @@ Unity Game Development Cookbook - Paris Buttfield-Addison, Jon Manning & Tim Nug
 Massively Multiplayer Game Programming with Unity 3D and Mirror - Chihming Chiu
 
 C# 10 in a Nutshell - Joseph Albahari
+
+C++ Primer - Stanley B. Lippman Josee Lajoie & Barbara E. Moo
