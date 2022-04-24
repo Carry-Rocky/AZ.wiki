@@ -592,6 +592,8 @@ Here are my solutions to some of the questions:
 
 1937 Maximum Number of Points with Cost https://leetcode.com/problems/maximum-number-of-points-with-cost/discuss/1730055/C%2B%2B-solution
 
+1944 Number of Visible People in a Queue https://leetcode.com/problems/number-of-visible-people-in-a-queue/discuss/1976782/C%2B%2B-solution
+
 2007 Find Original Array From Doubled Array https://leetcode.com/problems/find-original-array-from-doubled-array/discuss/1764344/C%2B%2B-solution
 
 2013 Detect Squares https://leetcode.com/problems/detect-squares/discuss/1785673/C%2B%2B-solution
