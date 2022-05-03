@@ -424,6 +424,8 @@ Here are my solutions to some of the questions:
 
 843 Guess the Word https://leetcode.com/problems/guess-the-word/discuss/1811483/C%2B%2B-solution
 
+844 Backspace String Compare https://leetcode.com/problems/backspace-string-compare/discuss/2003260/C%2B%2B-solution-with-explanation
+
 863 All Nodes Distance K in Binary Tree https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/discuss/1856535/C%2B%2B-solution-using-stack-with-explanation
 
 905 Sort Array By Parity https://leetcode.com/problems/sort-array-by-parity/discuss/2000663/C%2B%2B-solution
