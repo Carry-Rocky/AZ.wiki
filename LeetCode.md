@@ -352,6 +352,8 @@ Here are my solutions to some of the questions:
 
 564 Find the Closest Palindrome https://leetcode.com/problems/find-the-closest-palindrome/discuss/1477308/C%2B%2B-solution-with-explanation
 
+581 Shortest Unsorted Continuous Subarray https://leetcode.com/problems/shortest-unsorted-continuous-subarray/discuss/2003200/C%2B%2B-solution
+
 582 Kill Process https://leetcode.com/problems/kill-process/discuss/1518695/C%2B%2B-solution
 
 591 Tag Validator https://leetcode.com/problems/tag-validator/discuss/1985431/C%2B%2B-solution
