@@ -184,6 +184,8 @@ Here are my solutions to some of the questions:
 
 224 Basic Calculator https://leetcode.com/problems/basic-calculator/discuss/1422578/C%2B%2B-straightforward-solution
 
+225 Implement Stack using Queues https://leetcode.com/problems/implement-stack-using-queues/discuss/2009698/C%2B%2B-solution
+
 226 Invert Binary Tree https://leetcode.com/problems/invert-binary-tree/discuss/1622544/C%2B%2B-solution
 
 227 Basic Calculator II https://leetcode.com/problems/basic-calculator-ii/discuss/1579002/C%2B%2B-solution
