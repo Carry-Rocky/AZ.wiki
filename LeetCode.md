@@ -318,6 +318,8 @@ Here are my solutions to some of the questions:
 
 472 Concatenated Words https://leetcode.com/problems/concatenated-words/discuss/1684185/C%2B%2B-trie-solution-with-explanation
 
+484 Find Permutation https://leetcode.com/problems/find-permutation/discuss/2012219/C%2B%2B-solution-with-explanation
+
 489 Robot Room Cleaner https://leetcode.com/problems/robot-room-cleaner/discuss/1540721/C%2B%2B-solution
 
 498 Diagonal Traverse https://leetcode.com/problems/diagonal-traverse/discuss/1644184/C%2B%2B-straightforward-solution
