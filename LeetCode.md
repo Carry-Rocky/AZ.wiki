@@ -256,6 +256,8 @@ Here are my solutions to some of the questions:
 
 339 Nested List Weight Sum https://leetcode.com/problems/nested-list-weight-sum/discuss/1606910/C-solution
 
+341 Flatten Nested List Iterator https://leetcode.com/problems/flatten-nested-list-iterator/discuss/2018203/C%2B%2B-straightforward-solution
+
 344 Reverse String https://leetcode.com/problems/reverse-string/discuss/1539114/C%2B%2B-solution
 
 346 Moving Average from Data Stream https://leetcode.com/problems/moving-average-from-data-stream/discuss/1751445/C%2B%2B-solution
