@@ -48,6 +48,8 @@ Here are my solutions to some of the questions:
 
 46 Permutations https://leetcode.com/problems/permutations/discuss/1531809/C%2B%2B-solution-with-explanation
 
+47 Permutations II https://leetcode.com/problems/permutations-ii/discuss/2030605/C%2B%2B-solution
+
 48 Rotate Image https://leetcode.com/problems/rotate-image/discuss/1629380/C%2B%2B-solution
 
 49 Group Anagrams https://leetcode.com/problems/group-anagrams/discuss/1517089/C%2B%2B-solution
