@@ -404,6 +404,8 @@ Here are my solutions to some of the questions:
 
 735 Asteroid Collision https://leetcode.com/problems/asteroid-collision/discuss/1895848/C%2B%2B-solution-with-explanation
 
+743 Network Delay Time https://leetcode.com/problems/network-delay-time/discuss/2036602/C%2B%2B-solution-with-explanation
+
 766 Toeplitz Matrix https://leetcode.com/problems/toeplitz-matrix/discuss/1645739/C%2B%2B-solution
 
 767 Reorganize String https://leetcode.com/problems/reorganize-string/discuss/1538940/C%2B%2B-solution
