@@ -386,6 +386,8 @@ Here are my solutions to some of the questions:
 
 692 Top K Frequent Words https://leetcode.com/problems/top-k-frequent-words/discuss/1563652/C%2B%2B-solution
 
+694 Number of Distinct Islands https://leetcode.com/problems/number-of-distinct-islands/discuss/2040950/C%2B%2B-solution-with-explanation
+
 696 Count Binary Substrings https://leetcode.com/problems/count-binary-substrings/discuss/1667870/C%2B%2B-solution
 
 700 Search in a Binary Search Tree https://leetcode.com/problems/search-in-a-binary-search-tree/discuss/1542693/C%2B%2B-solution
