@@ -546,6 +546,8 @@ Here are my solutions to some of the questions:
 
 1376 Time Needed to Inform All Employees https://leetcode.com/problems/time-needed-to-inform-all-employees/discuss/1733097/C%2B%2B-solution-with-explanation
 
+1379 Find a Corresponding Node of a Binary Tree in a Clone of That Tree https://leetcode.com/problems/find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree/discuss/2046195/C%2B%2B-solution
+
 1382 Balance a Binary Search Tree https://leetcode.com/problems/balance-a-binary-search-tree/discuss/1751435/C%2B%2B-solution
 
 1386 Cinema Seat Allocation https://leetcode.com/problems/cinema-seat-allocation/discuss/1931551/C%2B%2B-bitset-solution-with-explanation
