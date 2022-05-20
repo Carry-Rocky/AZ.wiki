@@ -64,6 +64,8 @@ Here are my solutions to some of the questions:
 
 56 Merge Intervals https://leetcode.com/problems/merge-intervals/discuss/1520489/C%2B%2B-solution
 
+63 Unique Paths II https://leetcode.com/problems/unique-paths-ii/discuss/2055419/C%2B%2B-solution-with-explanation
+
 64 Minimum Path Sum https://leetcode.com/problems/minimum-path-sum/discuss/1626179/C%2B%2B-solution-with-explanation
 
 65 Valid Number https://leetcode.com/problems/valid-number/discuss/1703902/C%2B%2B-solution
