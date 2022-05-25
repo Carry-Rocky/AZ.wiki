@@ -276,6 +276,8 @@ Here are my solutions to some of the questions:
 
 348 Design Tic-Tac-Toe https://leetcode.com/problems/design-tic-tac-toe/discuss/1583986/C%2B%2B-solution
 
+354 Russian Doll Envelopes https://leetcode.com/problems/russian-doll-envelopes/discuss/2071676/C%2B%2B-solution-with-explanation
+
 359 Logger Rate Limiter https://leetcode.com/problems/logger-rate-limiter/discuss/1799850/C%2B%2B-solution
 
 362 Design Hit Counter https://leetcode.com/problems/design-hit-counter/discuss/1948380/C%2B%2B-solution
