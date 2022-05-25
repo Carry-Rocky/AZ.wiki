@@ -242,6 +242,8 @@ Here are my solutions to some of the questions:
 
 297 Serialize and Deserialize Binary Tree https://leetcode.com/problems/serialize-and-deserialize-binary-tree/discuss/1582207/C%2B%2B-pre-order-traversal-serialization
 
+300 Longest Increasing Subsequence https://leetcode.com/problems/longest-increasing-subsequence/discuss/2071520/C%2B%2B-solution-with-explanation
+
 301 Remove Invalid Parentheses https://leetcode.com/problems/remove-invalid-parentheses/discuss/1738242/C%2B%2B-solution
 
 310 Minimum Height Trees https://leetcode.com/problems/minimum-height-trees/discuss/1741056/C%2B%2B-solution
