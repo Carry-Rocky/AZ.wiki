@@ -166,6 +166,8 @@ Here are my solutions to some of the questions:
 
 186 Reverse Words in a String II https://leetcode.com/problems/reverse-words-in-a-string-ii/discuss/1539230/C%2B%2B-solution
 
+191 Number of 1 Bits https://leetcode.com/problems/number-of-1-bits/discuss/2074220/C%2B%2B-solution
+
 198 House Robber https://leetcode.com/problems/house-robber/discuss/1517180/C%2B%2B-solution-with-explanation
 
 199 Binary Tree Right Side View https://leetcode.com/problems/binary-tree-right-side-view/discuss/1795439/C%2B%2B-solution
