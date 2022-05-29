@@ -260,6 +260,8 @@ Here are my solutions to some of the questions:
 
 317 Shortest Distance from All Buildings https://leetcode.com/problems/shortest-distance-from-all-buildings/discuss/1611849/C-solution
 
+318 Maximum Product of Word Lengths https://leetcode.com/problems/maximum-product-of-word-lengths/discuss/2085307/C%2B%2B-straightforward-solution
+
 322 Coin Change https://leetcode.com/problems/coin-change/discuss/1515266/C%2B%2B-solution
 
 325 Maximum Size Subarray Sum Equals k https://leetcode.com/problems/maximum-size-subarray-sum-equals-k/discuss/1959067/C%2B%2B-solution
