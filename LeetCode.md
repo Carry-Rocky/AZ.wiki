@@ -30,6 +30,8 @@ Here are my solutions to some of the questions:
 
 27 Remove Element https://leetcode.com/problems/remove-element/discuss/1537465/C%2B%2B-solution
 
+29 Divide Two Integers https://leetcode.com/problems/divide-two-integers/discuss/2089868/C%2B%2B-solution
+
 31 Next Permutation https://leetcode.com/problems/next-permutation/discuss/1703706/C%2B%2B-solution-with-detailed-explanation
 
 32 Longest Valid Parentheses https://leetcode.com/problems/longest-valid-parentheses/discuss/2068295/C%2B%2B-solution-with-explanation
