@@ -586,6 +586,8 @@ Here are my solutions to some of the questions:
 
 1448 Count Good Nodes in Binary Tree https://leetcode.com/problems/count-good-nodes-in-binary-tree/discuss/1515276/C%2B%2B-solution
 
+1461 Check If a String Contains All Binary Codes of Size K https://leetcode.com/problems/check-if-a-string-contains-all-binary-codes-of-size-k/discuss/2092488/C%2B%2B-solution-with-explanation
+
 1466 Reorder Routes to Make All Paths Lead to the City Zero https://leetcode.com/problems/reorder-routes-to-make-all-paths-lead-to-the-city-zero/discuss/1537739/C%2B%2B-solution-with-explanation
 
 1481 Least Number of Unique Integers after K Removals https://leetcode.com/problems/least-number-of-unique-integers-after-k-removals/discuss/1681627/C%2B%2B-solution-with-explanation
