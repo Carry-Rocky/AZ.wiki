@@ -590,6 +590,8 @@ Here are my solutions to some of the questions:
 
 1466 Reorder Routes to Make All Paths Lead to the City Zero https://leetcode.com/problems/reorder-routes-to-make-all-paths-lead-to-the-city-zero/discuss/1537739/C%2B%2B-solution-with-explanation
 
+1480 Running Sum of 1d Array https://leetcode.com/problems/running-sum-of-1d-array/discuss/2096813/C%2B%2B-solution
+
 1481 Least Number of Unique Integers after K Removals https://leetcode.com/problems/least-number-of-unique-integers-after-k-removals/discuss/1681627/C%2B%2B-solution-with-explanation
 
 1487 Making File Names Unique https://leetcode.com/problems/making-file-names-unique/discuss/1924646/C%2B%2B-solution
