@@ -462,6 +462,8 @@ Here are my solutions to some of the questions:
 
 863 All Nodes Distance K in Binary Tree https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/discuss/1856535/C%2B%2B-solution-using-stack-with-explanation
 
+867 Transpose Matrix https://leetcode.com/problems/transpose-matrix/discuss/2100418/C%2B%2B-solution
+
 905 Sort Array By Parity https://leetcode.com/problems/sort-array-by-parity/discuss/2000663/C%2B%2B-solution
 
 907 Sum of Subarray Minimums https://leetcode.com/problems/sum-of-subarray-minimums/discuss/1655673/C%2B%2B-solution
