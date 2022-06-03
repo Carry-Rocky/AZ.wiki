@@ -252,6 +252,8 @@ Here are my solutions to some of the questions:
 
 301 Remove Invalid Parentheses https://leetcode.com/problems/remove-invalid-parentheses/discuss/1738242/C%2B%2B-solution
 
+304 Range Sum Query 2D - Immutable https://leetcode.com/problems/range-sum-query-2d-immutable/discuss/2105106/C%2B%2B-solution
+
 310 Minimum Height Trees https://leetcode.com/problems/minimum-height-trees/discuss/1741056/C%2B%2B-solution
 
 311 Sparse Matrix Multiplication https://leetcode.com/problems/sparse-matrix-multiplication/discuss/1911289/C%2B%2B-unordered_map-solution
