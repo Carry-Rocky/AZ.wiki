@@ -60,6 +60,8 @@ Here are my solutions to some of the questions:
 
 50 Pow(x, n) https://leetcode.com/problems/powx-n/discuss/1532589/C%2B%2B-solution-with-explanation
 
+51 N-Queens https://leetcode.com/problems/n-queens/discuss/2111769/C%2B%2B-straightforward-solution
+
 52 N-Queens II https://leetcode.com/problems/n-queens-ii/discuss/1348835/C%2B%2B-bit-mask-solution
 
 53 Maximum Subarray https://leetcode.com/problems/maximum-subarray/discuss/1622611/C%2B%2B-solution-with-explanation
