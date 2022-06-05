@@ -540,6 +540,8 @@ Here are my solutions to some of the questions:
 
 1192 Critical Connections in a Network https://leetcode.com/problems/critical-connections-in-a-network/discuss/1656990/C%2B%2B-solution-with-explanation
 
+1195 Fizz Buzz Multithreaded https://leetcode.com/problems/fizz-buzz-multithreaded/discuss/2116069/C%2B%2B-solution
+
 1209 Remove All Adjacent Duplicates in String II https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii/discuss/2012168/C%2B%2B-solution
 
 1216 Valid Palindrome III https://leetcode.com/problems/valid-palindrome-iii/discuss/1751417/C%2B%2B-solution-with-explanation
