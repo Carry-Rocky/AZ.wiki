@@ -162,6 +162,8 @@ Here are my solutions to some of the questions:
 
 158 Read N Characters Given read4 II - Call Multiple Times https://leetcode.com/problems/read-n-characters-given-read4-ii-call-multiple-times/discuss/1799227/C%2B%2B-solution
 
+160 Intersection of Two Linked Lists https://leetcode.com/problems/intersection-of-two-linked-lists/discuss/2116137/C%2B%2B-solution
+
 162 Find Peak Element https://leetcode.com/problems/find-peak-element/discuss/1640551/C%2B%2B-solution-with-explanation
 
 168 Excel Sheet Column Title https://leetcode.com/problems/excel-sheet-column-title/discuss/1467298/C%2B%2B-solution-with-explanation
