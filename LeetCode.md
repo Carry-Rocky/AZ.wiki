@@ -166,6 +166,8 @@ Here are my solutions to some of the questions:
 
 162 Find Peak Element https://leetcode.com/problems/find-peak-element/discuss/1640551/C%2B%2B-solution-with-explanation
 
+167 Two Sum II - Input Array Is Sorted https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/discuss/2129231/C%2B%2B-solution
+
 168 Excel Sheet Column Title https://leetcode.com/problems/excel-sheet-column-title/discuss/1467298/C%2B%2B-solution-with-explanation
 
 173 Binary Search Tree Iterator https://leetcode.com/problems/binary-search-tree-iterator/discuss/1510040/C%2B%2B-solution
