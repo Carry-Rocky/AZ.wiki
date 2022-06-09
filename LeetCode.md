@@ -572,6 +572,8 @@ Here are my solutions to some of the questions:
 
 1312 Minimum Insertion Steps to Make a String Palindrome https://leetcode.com/problems/minimum-insertion-steps-to-make-a-string-palindrome/discuss/1527512/C%2B%2B-solution-with-explanation
 
+1332 Remove Palindromic Subsequences https://leetcode.com/problems/remove-palindromic-subsequences/discuss/2128471/C%2B%2B-solution
+
 1342 Number of Steps to Reduce a Number to Zero https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/discuss/2077727/C%2B%2B-solution
 
 1344 Angle Between Hands of a Clock https://leetcode.com/problems/angle-between-hands-of-a-clock/discuss/1510028/C%2B%2B-solution
