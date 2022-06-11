@@ -646,6 +646,8 @@ Here are my solutions to some of the questions:
 
 1653 Minimum Deletions to Make String Balanced https://leetcode.com/problems/minimum-deletions-to-make-string-balanced/discuss/1941377/C%2B%2B-solution
 
+1658 Minimum Operations to Reduce X to Zero https://leetcode.com/problems/minimum-operations-to-reduce-x-to-zero/discuss/2136761/C%2B%2B-solution
+
 1679 Max Number of K-Sum Pairs https://leetcode.com/problems/max-number-of-k-sum-pairs/discuss/2006042/C%2B%2B-solution
 
 1703 Minimum Adjacent Swaps for K Consecutive Ones https://leetcode.com/problems/minimum-adjacent-swaps-for-k-consecutive-ones/discuss/1522931/C%2B%2B-solution-with-detailed-explanation
