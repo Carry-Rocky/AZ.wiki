@@ -122,6 +122,8 @@ Here are my solutions to some of the questions:
 
 119 Pascal's Triangle II https://leetcode.com/problems/pascals-triangle-ii/discuss/1531019/C%2B%2B-solution
 
+120 Triangle https://leetcode.com/problems/triangle/discuss/2145713/C%2B%2B-solution
+
 121 Best Time to Buy and Sell Stock https://leetcode.com/problems/best-time-to-buy-and-sell-stock/discuss/1622568/C%2B%2B-solution
 
 122 Best Time to Buy and Sell Stock II https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/discuss/1633509/C%2B%2B-solution-with-explanation
