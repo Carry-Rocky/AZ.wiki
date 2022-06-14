@@ -396,6 +396,8 @@ Here are my solutions to some of the questions:
 
 582 Kill Process https://leetcode.com/problems/kill-process/discuss/1518695/C%2B%2B-solution
 
+583 Delete Operation for Two Strings https://leetcode.com/problems/delete-operation-for-two-strings/discuss/2149456/C%2B%2B-solution
+
 591 Tag Validator https://leetcode.com/problems/tag-validator/discuss/1985431/C%2B%2B-solution
 
 609 Find Duplicate File in System https://leetcode.com/problems/find-duplicate-file-in-system/discuss/1965146/C%2B%2B-straightforward-solution
