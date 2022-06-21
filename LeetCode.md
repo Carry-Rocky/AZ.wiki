@@ -506,6 +506,8 @@ Here are my solutions to some of the questions:
 
 963 Minimum Area Rectangle II https://leetcode.com/problems/minimum-area-rectangle-ii/discuss/1717703/C%2B%2B-solution
 
+968 Binary Tree Cameras https://leetcode.com/problems/binary-tree-cameras/discuss/2177520/C%2B%2B-solution
+
 973 K Closest Points to Origin https://leetcode.com/problems/k-closest-points-to-origin/discuss/1792829/C%2B%2B-solution
 
 979 Distribute Coins in Binary Tree https://leetcode.com/problems/distribute-coins-in-binary-tree/discuss/1934693/C%2B%2B-solution
