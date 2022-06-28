@@ -646,6 +646,8 @@ Here are my solutions to some of the questions:
 
 1641 Count Sorted Vowel Strings https://leetcode.com/problems/count-sorted-vowel-strings/discuss/2027713/C%2B%2B-solution-with-explanation
 
+1642 Furthest Building You Can Reach https://leetcode.com/problems/furthest-building-you-can-reach/discuss/2208185/C%2B%2B-solution
+
 1644 Lowest Common Ancestor of a Binary Tree II https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree-ii/discuss/1799337/C%2B%2B-solution
 
 1647 Minimum Deletions to Make Character Frequencies Unique https://leetcode.com/problems/minimum-deletions-to-make-character-frequencies-unique/discuss/1527404/C%2B%2B-solution-with-explanation
