@@ -406,6 +406,8 @@ Here are my solutions to some of the questions:
 
 616 Add Bold Tag in String https://leetcode.com/problems/add-bold-tag-in-string/discuss/1756891/C%2B%2B-solution-with-explanation
 
+630 Course Schedule III https://leetcode.com/problems/course-schedule-iii/discuss/2234408/C%2B%2B-solution-with-explanation
+
 647 Palindromic Substrings https://leetcode.com/problems/palindromic-substrings/discuss/1868947/C%2B%2B-solution
 
 652 Find Duplicate Subtrees https://leetcode.com/problems/find-duplicate-subtrees/discuss/1893324/C%2B%2B-solution
