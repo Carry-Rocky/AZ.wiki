@@ -670,6 +670,8 @@ Here are my solutions to some of the questions:
 
 1679 Max Number of K-Sum Pairs https://leetcode.com/problems/max-number-of-k-sum-pairs/discuss/2006042/C%2B%2B-solution
 
+1689 Partitioning Into Minimum Number Of Deci-Binary Numbers https://leetcode.com/problems/partitioning-into-minimum-number-of-deci-binary-numbers/discuss/2238650/C%2B%2B-solution-with-explanation
+
 1695 Maximum Erasure Value https://leetcode.com/problems/maximum-erasure-value/discuss/2141940/C%2B%2B-solution
 
 1703 Minimum Adjacent Swaps for K Consecutive Ones https://leetcode.com/problems/minimum-adjacent-swaps-for-k-consecutive-ones/discuss/1522931/C%2B%2B-solution-with-detailed-explanation
