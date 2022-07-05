@@ -566,6 +566,8 @@ Here are my solutions to some of the questions:
 
 1216 Valid Palindrome III https://leetcode.com/problems/valid-palindrome-iii/discuss/1751417/C%2B%2B-solution-with-explanation
 
+1229 Meeting Scheduler https://leetcode.com/problems/meeting-scheduler/discuss/2238841/C%2B%2B-solution
+
 1239 Maximum Length of a Concatenated String with Unique Characters https://leetcode.com/problems/maximum-length-of-a-concatenated-string-with-unique-characters/discuss/1520390/C%2B%2B-fast-bit-masking-solution-with-explanation
 
 1248 Count Number of Nice Subarrays https://leetcode.com/problems/count-number-of-nice-subarrays/discuss/1955639/C%2B%2B-solution
