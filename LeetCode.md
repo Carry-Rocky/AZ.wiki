@@ -620,6 +620,8 @@ Here are my solutions to some of the questions:
 
 1461 Check If a String Contains All Binary Codes of Size K https://leetcode.com/problems/check-if-a-string-contains-all-binary-codes-of-size-k/discuss/2092488/C%2B%2B-solution-with-explanation
 
+1465 Maximum Area of a Piece of Cake After Horizontal and Vertical Cuts https://leetcode.com/problems/maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts/discuss/2239336/C%2B%2B-solution
+
 1466 Reorder Routes to Make All Paths Lead to the City Zero https://leetcode.com/problems/reorder-routes-to-make-all-paths-lead-to-the-city-zero/discuss/1537739/C%2B%2B-solution-with-explanation
 
 1480 Running Sum of 1d Array https://leetcode.com/problems/running-sum-of-1d-array/discuss/2096813/C%2B%2B-solution
