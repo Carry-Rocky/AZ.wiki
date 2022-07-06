@@ -376,6 +376,8 @@ Here are my solutions to some of the questions:
 
 523 Continuous Subarray Sum https://leetcode.com/problems/continuous-subarray-sum/discuss/1617566/C-solution-with-explanation
 
+527 Word Abbreviation https://leetcode.com/problems/word-abbreviation/discuss/2244980/C%2B%2B-solution
+
 528 Random Pick with Weight https://leetcode.com/problems/random-pick-with-weight/discuss/1743483/C%2B%2B-solution
 
 531 Lonely Pixel I https://leetcode.com/problems/lonely-pixel-i/discuss/1518711/C%2B%2B-solution-with-explanation
