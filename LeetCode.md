@@ -312,6 +312,8 @@ Here are my solutions to some of the questions:
 
 371 Sum of Two Integers https://leetcode.com/problems/sum-of-two-integers/discuss/1558469/C%2B%2B-solution-with-detailed-explanation
 
+376 Wiggle Subsequence https://leetcode.com/problems/wiggle-subsequence/discuss/2248840/C%2B%2B-solution
+
 377 Combination Sum IV https://leetcode.com/problems/combination-sum-iv/discuss/1714660/C%2B%2B-solution
 
 380 Insert Delete GetRandom O(1) https://leetcode.com/problems/insert-delete-getrandom-o1/discuss/1945163/C%2B%2B-solution
