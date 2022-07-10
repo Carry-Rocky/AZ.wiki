@@ -456,6 +456,8 @@ Here are my solutions to some of the questions:
 
 745 Prefix and Suffix Search https://leetcode.com/problems/prefix-and-suffix-search/discuss/2180739/C%2B%2B-solution
 
+746 Min Cost Climbing Stairs https://leetcode.com/problems/min-cost-climbing-stairs/discuss/2261672/C%2B%2B-solution
+
 766 Toeplitz Matrix https://leetcode.com/problems/toeplitz-matrix/discuss/1645739/C%2B%2B-solution
 
 767 Reorganize String https://leetcode.com/problems/reorganize-string/discuss/1538940/C%2B%2B-solution
