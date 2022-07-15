@@ -118,6 +118,8 @@ Here are my solutions to some of the questions:
 
 104 Maximum Depth of Binary Tree https://leetcode.com/problems/maximum-depth-of-binary-tree/discuss/1520309/C%2B%2B-solution
 
+105 Construct Binary Tree from Preorder and Inorder Traversal https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/discuss/2287877/C%2B%2B-solution
+
 108 Convert Sorted Array to Binary Search Tree https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/discuss/1577033/C%2B%2B-solution
 
 117 Populating Next Right Pointers in Each Node II https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/discuss/1532447/C%2B%2B-solution
