@@ -436,6 +436,8 @@ Here are my solutions to some of the questions:
 
 694 Number of Distinct Islands https://leetcode.com/problems/number-of-distinct-islands/discuss/2040950/C%2B%2B-solution-with-explanation
 
+695 Max Area of Island https://leetcode.com/problems/max-area-of-island/discuss/2287883/C%2B%2B-solution
+
 696 Count Binary Substrings https://leetcode.com/problems/count-binary-substrings/discuss/1667870/C%2B%2B-solution
 
 700 Search in a Binary Search Tree https://leetcode.com/problems/search-in-a-binary-search-tree/discuss/1542693/C%2B%2B-solution
