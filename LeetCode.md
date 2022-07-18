@@ -562,6 +562,8 @@ Here are my solutions to some of the questions:
 
 1060 Missing Element in Sorted Array https://leetcode.com/problems/missing-element-in-sorted-array/discuss/1902295/C%2B%2B-binary-search-solution
 
+1074 Number of Submatrices That Sum to Target https://leetcode.com/problems/number-of-submatrices-that-sum-to-target/discuss/2297943/C%2B%2B-solution
+
 1091 Shortest Path in Binary Matrix https://leetcode.com/problems/shortest-path-in-binary-matrix/discuss/1720386/C%2B%2B-solution
 
 1096 Brace Expansion II https://leetcode.com/problems/brace-expansion-ii/discuss/1921860/C%2B%2B-solution-with-explanation
