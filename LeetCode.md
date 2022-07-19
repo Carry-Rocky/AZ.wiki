@@ -582,6 +582,8 @@ Here are my solutions to some of the questions:
 
 1167 Minimum Cost to Connect Sticks https://leetcode.com/problems/minimum-cost-to-connect-sticks/discuss/1674169/C%2B%2B-solution
 
+1182 Shortest Distance to Target Color https://leetcode.com/problems/shortest-distance-to-target-color/discuss/2301915/C%2B%2B-solution
+
 1192 Critical Connections in a Network https://leetcode.com/problems/critical-connections-in-a-network/discuss/1656990/C%2B%2B-solution-with-explanation
 
 1195 Fizz Buzz Multithreaded https://leetcode.com/problems/fizz-buzz-multithreaded/discuss/2116069/C%2B%2B-solution
