@@ -124,6 +124,8 @@ Here are my solutions to some of the questions:
 
 117 Populating Next Right Pointers in Each Node II https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/discuss/1532447/C%2B%2B-solution
 
+118 Pascal's Triangle https://leetcode.com/problems/pascals-triangle/discuss/2301635/C%2B%2B-solution
+
 119 Pascal's Triangle II https://leetcode.com/problems/pascals-triangle-ii/discuss/1531019/C%2B%2B-solution
 
 120 Triangle https://leetcode.com/problems/triangle/discuss/2145713/C%2B%2B-solution
