@@ -94,6 +94,8 @@ Here are my solutions to some of the questions:
 
 84 Largest Rectangle in Histogram https://leetcode.com/problems/largest-rectangle-in-histogram/discuss/1518701/C%2B%2B-solution-with-explanation
 
+86 Partition List https://leetcode.com/problems/partition-list/discuss/2316236/C%2B%2B-straightforward-solution
+
 88 Merge Sorted Array https://leetcode.com/problems/merge-sorted-array/discuss/1751468/C%2B%2B-solution
 
 92 Reverse Linked List II https://leetcode.com/problems/reverse-linked-list-ii/discuss/2315167/C%2B%2B-straightforward-solution
