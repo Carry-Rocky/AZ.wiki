@@ -96,6 +96,8 @@ Here are my solutions to some of the questions:
 
 88 Merge Sorted Array https://leetcode.com/problems/merge-sorted-array/discuss/1751468/C%2B%2B-solution
 
+92 Reverse Linked List II https://leetcode.com/problems/reverse-linked-list-ii/discuss/2315167/C%2B%2B-straightforward-solution
+
 93 Restore IP Addresses https://leetcode.com/problems/restore-ip-addresses/discuss/1915445/C%2B%2B-straightforward-solution
 
 94 Binary Tree Inorder Traversal https://leetcode.com/problems/binary-tree-inorder-traversal/discuss/1510041/C%2B%2B-solution
