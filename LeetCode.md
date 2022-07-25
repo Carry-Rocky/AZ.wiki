@@ -38,6 +38,8 @@ Here are my solutions to some of the questions:
 
 33 Search in Rotated Sorted Array https://leetcode.com/problems/search-in-rotated-sorted-array/discuss/1544726/simple-C%2B%2B-solution-with-explanation
 
+34 Find First and Last Position of Element in Sorted Array https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/discuss/2330164/C%2B%2B-straightforward-solution
+
 36 Valid Sudoku https://leetcode.com/problems/valid-sudoku/discuss/1571027/C%2B%2B-solution-with-bitmask
 
 37 Sudoku Solver https://leetcode.com/problems/sudoku-solver/discuss/1558194/C%2B%2B-bitmask-solution-beats-100
