@@ -284,6 +284,8 @@ Here are my solutions to some of the questions:
 
 314 Binary Tree Vertical Order Traversal https://leetcode.com/problems/binary-tree-vertical-order-traversal/discuss/1722766/C%2B%2B-solution
 
+315 Count of Smaller Numbers After Self https://leetcode.com/problems/count-of-smaller-numbers-after-self/discuss/2330050/C%2B%2B-straightforward-solution
+
 317 Shortest Distance from All Buildings https://leetcode.com/problems/shortest-distance-from-all-buildings/discuss/1611849/C-solution
 
 318 Maximum Product of Word Lengths https://leetcode.com/problems/maximum-product-of-word-lengths/discuss/2085307/C%2B%2B-straightforward-solution
