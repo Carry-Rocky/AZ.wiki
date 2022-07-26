@@ -572,6 +572,8 @@ Here are my solutions to some of the questions:
 
 1048 Longest String Chain https://leetcode.com/problems/longest-string-chain/discuss/1817959/C%2B%2B-solution
 
+1059 All Paths from Source Lead to Destination https://leetcode.com/problems/all-paths-from-source-lead-to-destination/discuss/2334472/C%2B%2B-solution-with-explanation
+
 1060 Missing Element in Sorted Array https://leetcode.com/problems/missing-element-in-sorted-array/discuss/1902295/C%2B%2B-binary-search-solution
 
 1074 Number of Submatrices That Sum to Target https://leetcode.com/problems/number-of-submatrices-that-sum-to-target/discuss/2297943/C%2B%2B-solution
