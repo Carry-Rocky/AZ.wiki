@@ -128,6 +128,8 @@ Here are my solutions to some of the questions:
 
 108 Convert Sorted Array to Binary Search Tree https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/discuss/1577033/C%2B%2B-solution
 
+114 Flatten Binary Tree to Linked List https://leetcode.com/problems/flatten-binary-tree-to-linked-list/discuss/2339353/C%2B%2B-solution-with-explanation
+
 117 Populating Next Right Pointers in Each Node II https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/discuss/1532447/C%2B%2B-solution
 
 118 Pascal's Triangle https://leetcode.com/problems/pascals-triangle/discuss/2301635/C%2B%2B-solution
