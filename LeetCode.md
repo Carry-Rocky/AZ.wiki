@@ -242,6 +242,8 @@ Here are my solutions to some of the questions:
 
 249 Group Shifted Strings https://leetcode.com/problems/group-shifted-strings/discuss/1611927/C-solution
 
+251 Flatten 2D Vector https://leetcode.com/problems/flatten-2d-vector/discuss/2348639/C%2B%2B-straightforward-solution
+
 253 Meeting Rooms II https://leetcode.com/problems/meeting-rooms-ii/discuss/1520466/C%2B%2B-solution-with-explanation
 
 256 Paint House https://leetcode.com/problems/paint-house/discuss/2239575/C%2B%2B-straightforward-solution
