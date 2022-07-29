@@ -522,6 +522,8 @@ Here are my solutions to some of the questions:
 
 867 Transpose Matrix https://leetcode.com/problems/transpose-matrix/discuss/2100418/C%2B%2B-solution
 
+890 Find and Replace Pattern https://leetcode.com/problems/find-and-replace-pattern/discuss/2348568/C%2B%2B-solution-with-explanation
+
 905 Sort Array By Parity https://leetcode.com/problems/sort-array-by-parity/discuss/2000663/C%2B%2B-solution
 
 907 Sum of Subarray Minimums https://leetcode.com/problems/sum-of-subarray-minimums/discuss/1655673/C%2B%2B-solution
