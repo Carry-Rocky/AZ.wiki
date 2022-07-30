@@ -534,6 +534,8 @@ Here are my solutions to some of the questions:
 
 915 Partition Array into Disjoint Intervals https://leetcode.com/problems/partition-array-into-disjoint-intervals/discuss/1530974/C%2B%2B-solution
 
+916 Word Subsets https://leetcode.com/problems/word-subsets/discuss/2353470/C%2B%2B-straightforward-solution
+
 921 Minimum Add to Make Parentheses Valid https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/discuss/1722789/C%2B%2B-solution
 
 926 Flip String to Monotone Increasing https://leetcode.com/problems/flip-string-to-monotone-increasing/discuss/1669705/C%2B%2B-solution-with-explanation
