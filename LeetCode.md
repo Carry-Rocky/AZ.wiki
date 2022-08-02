@@ -336,6 +336,8 @@ Here are my solutions to some of the questions:
 
 377 Combination Sum IV https://leetcode.com/problems/combination-sum-iv/discuss/1714660/C%2B%2B-solution
 
+378 Kth Smallest Element in a Sorted Matrix https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/discuss/2367300/C%2B%2B-solution
+
 380 Insert Delete GetRandom O(1) https://leetcode.com/problems/insert-delete-getrandom-o1/discuss/1945163/C%2B%2B-solution
 
 384 Shuffle an Array https://leetcode.com/problems/shuffle-an-array/discuss/1585516/C%2B%2B-solution
