@@ -526,6 +526,8 @@ Here are my solutions to some of the questions:
 
 844 Backspace String Compare https://leetcode.com/problems/backspace-string-compare/discuss/2003260/C%2B%2B-solution-with-explanation
 
+858 Mirror Reflection https://leetcode.com/problems/mirror-reflection/discuss/2377161/C%2B%2B-solution-with-explanation
+
 863 All Nodes Distance K in Binary Tree https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/discuss/1856535/C%2B%2B-solution-using-stack-with-explanation
 
 867 Transpose Matrix https://leetcode.com/problems/transpose-matrix/discuss/2100418/C%2B%2B-solution
