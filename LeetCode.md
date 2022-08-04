@@ -478,6 +478,8 @@ Here are my solutions to some of the questions:
 
 722 Remove Comments https://leetcode.com/problems/remove-comments/discuss/1962316/C%2B%2B-straightforward-solution
 
+729 My Calendar I https://leetcode.com/problems/my-calendar-i/discuss/2376637/C%2B%2B-solution
+
 732 My Calendar III https://leetcode.com/problems/my-calendar-iii/discuss/1808365/C%2B%2B-solution
 
 735 Asteroid Collision https://leetcode.com/problems/asteroid-collision/discuss/1895848/C%2B%2B-solution-with-explanation
