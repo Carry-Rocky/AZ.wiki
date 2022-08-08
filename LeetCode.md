@@ -372,6 +372,8 @@ Here are my solutions to some of the questions:
 
 456 132 Pattern https://leetcode.com/problems/132-pattern/discuss/2017384/C%2B%2B-solution-with-explanation
 
+458 Poor Pigs https://leetcode.com/problems/poor-pigs/discuss/2396078/C%2B%2B-solution-with-explanation
+
 459 Repeated Substring Pattern https://leetcode.com/problems/repeated-substring-pattern/discuss/1325804/Simple-C%2B%2B-solution-with-detailed-explanation
 
 460 LFU Cache https://leetcode.com/problems/lfu-cache/discuss/1518705/C%2B%2B-solution-with-explanation
