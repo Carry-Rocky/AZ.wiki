@@ -514,6 +514,8 @@ Here are my solutions to some of the questions:
 
 820 Short Encoding of Words https://leetcode.com/problems/short-encoding-of-words/discuss/2185652/C%2B%2B-solution
 
+823 Binary Trees With Factors https://leetcode.com/problems/binary-trees-with-factors/discuss/2400060/C%2B%2B-solution
+
 825 Friends Of Appropriate Ages https://leetcode.com/problems/friends-of-appropriate-ages/discuss/1871984/C%2B%2B-solution
 
 827 Making A Large Island https://leetcode.com/problems/making-a-large-island/discuss/1798063/C%2B%2B-solution
