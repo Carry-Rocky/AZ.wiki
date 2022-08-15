@@ -12,6 +12,8 @@ Here are my solutions to some of the questions:
 
 12 Integer to Roman https://leetcode.com/problems/integer-to-roman/discuss/1403877/c-straightforward-solution
 
+13 Roman to Integer https://leetcode.com/problems/roman-to-integer/discuss/2426934/C%2B%2B-straightforward-solution
+
 15 3Sum https://leetcode.com/problems/3sum/discuss/1788303/C%2B%2B-solution
 
 16 3Sum Closest https://leetcode.com/problems/3sum-closest/discuss/1790418/C%2B%2B-solution
