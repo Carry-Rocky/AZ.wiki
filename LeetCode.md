@@ -514,6 +514,8 @@ Here are my solutions to some of the questions:
 
 796 Rotate String https://leetcode.com/problems/rotate-string/discuss/1540737/C%2B%2B-solution-with-explanation
 
+804 Unique Morse Code Words https://leetcode.com/problems/unique-morse-code-words/discuss/2436956/C%2B%2B-straightforward-solution
+
 820 Short Encoding of Words https://leetcode.com/problems/short-encoding-of-words/discuss/2185652/C%2B%2B-solution
 
 823 Binary Trees With Factors https://leetcode.com/problems/binary-trees-with-factors/discuss/2400060/C%2B%2B-solution
